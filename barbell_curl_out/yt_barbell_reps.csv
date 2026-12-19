@@ -1,0 +1,50 @@
+video,rep,start_s,end_s,dur_s,best_elbow_deg,rules,v4_nn,shrug,elbow_flare,elbow_forward,body_sway,leg_drive
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,1,0.27,1.8,1.53,98.1,half_rep,,0.012,0.018,0.09,0.057,0.015
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,2,2.54,3.54,1.0,101.1,"half_rep, too_fast, uneven_arms",leg_drive:0.64,0.006,0.024,0.027,0.215,0.639
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,3,3.6,5.14,1.53,116.1,"half_rep, uneven_arms",elbow_flare:0.86,0.071,0.86,0.022,0.229,0.055
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,4,14.35,17.35,3.0,77.1,,elbow_forward:0.60,0.349,0.056,0.597,0.335,0.024
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,5,20.22,22.22,2.0,93.0,half_rep,elbow_forward:0.62,0.37,0.39,0.623,0.187,0.028
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,6,23.22,24.89,1.67,92.4,half_rep,elbow_forward:0.59,0.356,0.14,0.592,0.217,0.027
+6DeLZ6cbgWQ_How to Perform Standing Dumbbell Bic,7,25.89,27.56,1.67,94.3,half_rep,elbow_forward:0.53,0.315,0.138,0.529,0.245,0.03
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,1,5.87,6.93,1.07,97.9,"half_rep, too_fast",,0.022,0.064,0.04,0.053,0.049
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,2,9.07,10.07,1.0,100.1,"half_rep, too_fast",,0.022,0.055,0.033,0.037,0.043
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,3,12.6,13.53,0.93,113.3,"half_rep, too_fast, dropped_fast",,0.035,0.174,0.033,0.039,0.027
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,4,16.4,17.33,0.93,104.3,"half_rep, too_fast, dropped_fast",,0.038,0.059,0.027,0.051,0.043
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,5,20.07,21.0,0.93,105.9,"half_rep, too_fast, dropped_fast",,0.049,0.075,0.031,0.059,0.06
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,6,23.8,24.73,0.93,108.1,"half_rep, too_fast",,0.03,0.062,0.045,0.047,0.065
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,7,27.4,28.47,1.07,107.3,"half_rep, too_fast",,0.034,0.189,0.026,0.037,0.036
+9BpYNH4nb_Q_How to Do Barbell Curls ｜ Perfect Fo,8,31.13,32.0,0.87,103.1,"half_rep, too_fast",,0.024,0.074,0.043,0.048,0.048
+BfoePOn97HE_How to do correct barbell bicep curl,1,0.2,1.27,1.07,86.3,too_fast,,0.024,0.037,0.311,0.056,0.046
+BfoePOn97HE_How to do correct barbell bicep curl,2,2.53,3.6,1.07,83.9,too_fast,,0.025,0.043,0.059,0.07,0.019
+BfoePOn97HE_How to do correct barbell bicep curl,3,5.0,6.33,1.33,77.4,dropped_fast,,0.012,0.073,0.127,0.037,0.021
+BfoePOn97HE_How to do correct barbell bicep curl,4,7.47,9.07,1.6,79.7,dropped_fast,,0.035,0.147,0.125,0.185,0.041
+BfoePOn97HE_How to do correct barbell bicep curl,5,10.27,11.87,1.6,77.1,,,0.018,0.025,0.138,0.066,0.02
+BfoePOn97HE_How to do correct barbell bicep curl,6,13.07,16.0,2.93,83.7,,,0.0,0.057,0.005,0.014,0.0
+BfoePOn97HE_How to do correct barbell bicep curl,7,24.53,26.27,1.73,78.6,,,0.017,0.196,0.063,0.035,0.069
+BfoePOn97HE_How to do correct barbell bicep curl,8,27.73,29.4,1.67,77.3,dropped_fast,,0.022,0.113,0.06,0.061,0.049
+BfoePOn97HE_How to do correct barbell bicep curl,9,30.93,32.6,1.67,79.5,dropped_fast,,0.021,0.166,0.095,0.056,0.019
+JnLFSFurrqQ_Barbell Curl Normal Grip,1,0.67,3.67,3.0,90.4,half_rep,elbow_forward:0.69,0.115,0.333,0.689,0.157,0.026
+JnLFSFurrqQ_Barbell Curl Normal Grip,2,4.67,7.08,2.42,87.4,dropped_fast,elbow_flare:0.91,0.062,0.914,0.109,0.083,0.017
+JnLFSFurrqQ_Barbell Curl Normal Grip,3,7.92,10.25,2.33,90.1,"half_rep, dropped_fast",elbow_flare:0.91,0.054,0.906,0.086,0.092,0.024
+JnLFSFurrqQ_Barbell Curl Normal Grip,4,11.08,13.17,2.08,87.4,dropped_fast,elbow_flare:0.92,0.06,0.916,0.08,0.174,0.227
+N5x5M1x1Gd0_How To Do A Barbell Bicep Curl,1,0.67,2.67,2.0,71.5,uneven_arms,elbow_flare:0.89,0.046,0.887,0.04,0.086,0.029
+N5x5M1x1Gd0_How To Do A Barbell Bicep Curl,2,4.17,6.26,2.09,74.1,dropped_fast,elbow_flare:0.92,0.05,0.924,0.037,0.096,0.03
+N5x5M1x1Gd0_How To Do A Barbell Bicep Curl,3,7.76,9.84,2.09,72.0,"dropped_fast, uneven_arms",elbow_flare:0.86,0.065,0.858,0.061,0.121,0.032
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,1,8.47,9.87,1.4,23.2,,elbow_flare:0.84,0.0,0.839,0.001,0.003,0.025
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,2,17.07,19.27,2.2,74.4,uneven_arms,"shrug:0.85, leg_drive:1.00",0.847,0.001,0.0,0.0,1.0
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,3,20.47,22.13,1.67,76.1,"dropped_fast, uneven_arms","elbow_flare:0.86, leg_drive:1.00",0.0,0.862,0.0,0.007,1.0
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,4,22.4,26.13,3.73,94.3,half_rep,elbow_forward:0.64,0.011,0.058,0.641,0.025,0.033
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,5,27.2,30.67,3.47,72.6,,,0.114,0.196,0.076,0.034,0.419
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,6,31.47,32.13,0.67,64.0,"too_fast, uneven_arms",leg_drive:0.98,0.027,0.208,0.019,0.035,0.983
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,7,32.13,33.73,1.6,100.8,half_rep,leg_drive:0.87,0.017,0.16,0.087,0.003,0.87
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,8,34.33,36.47,2.13,91.2,half_rep,,0.013,0.039,0.476,0.028,0.048
+dDI8ClxRS04_Barbell Curl - Biceps Exercise - Bod,9,37.0,39.0,2.0,91.9,half_rep,elbow_forward:0.64,0.013,0.036,0.638,0.019,0.053
+hSTpqatft5k_Barbell Curl - Biceps Exercise,1,11.08,13.41,2.34,87.4,uneven_arms,,0.006,0.138,0.007,0.019,0.01
+hSTpqatft5k_Barbell Curl - Biceps Exercise,2,18.28,19.89,1.6,88.1,dropped_fast,,0.165,0.08,0.265,0.032,0.005
+hSTpqatft5k_Barbell Curl - Biceps Exercise,3,20.09,21.62,1.54,62.8,dropped_fast,,0.055,0.311,0.024,0.01,0.002
+hSTpqatft5k_Barbell Curl - Biceps Exercise,4,22.02,28.29,6.27,91.9,"half_rep, too_slow",leg_drive:1.00,0.0,0.01,0.001,0.0,0.998
+hSTpqatft5k_Barbell Curl - Biceps Exercise,5,29.43,32.5,3.07,52.8,,elbow_flare:0.69,0.0,0.692,0.0,0.001,0.455
+hSTpqatft5k_Barbell Curl - Biceps Exercise,6,32.83,39.37,6.54,45.1,too_slow,,0.015,0.041,0.021,0.019,0.306
+hSTpqatft5k_Barbell Curl - Biceps Exercise,7,44.38,47.38,3.0,86.6,dropped_fast,,0.043,0.054,0.275,0.116,0.038
+hSTpqatft5k_Barbell Curl - Biceps Exercise,8,48.38,51.58,3.2,81.6,,,0.006,0.215,0.061,0.011,0.0
+hSTpqatft5k_Barbell Curl - Biceps Exercise,9,52.58,55.46,2.87,74.7,uneven_arms,,0.058,0.097,0.027,0.315,0.039

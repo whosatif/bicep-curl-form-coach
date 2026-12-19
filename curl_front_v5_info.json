@@ -1,0 +1,81 @@
+{
+  "channels": [
+    "elbowL",
+    "elbowR",
+    "shrug",
+    "flareL",
+    "flareR",
+    "fwdL",
+    "fwdR",
+    "sway",
+    "side_lean",
+    "lean_z",
+    "knee",
+    "hip_drop"
+  ],
+  "mistakes": [
+    "shrug",
+    "elbow_flare",
+    "elbow_forward",
+    "body_sway",
+    "leg_drive"
+  ],
+  "rules": [
+    "half_rep",
+    "too_fast",
+    "too_slow",
+    "dropped_fast",
+    "uneven_arms"
+  ],
+  "frames": 32,
+  "down_deg": 140.0,
+  "up_deg": 118.0,
+  "half_rep_above": 90.0,
+  "too_fast_s": 1.3,
+  "too_slow_s": 5.0,
+  "channel_weights": {
+    "elbowL": 1.0,
+    "elbowR": 1.0,
+    "shrug": 0.9,
+    "flareL": 0.9,
+    "flareR": 0.9,
+    "fwdL": 0.6,
+    "fwdR": 0.6,
+    "sway": 0.7,
+    "side_lean": 0.7,
+    "lean_z": 0.5,
+    "knee": 0.3,
+    "hip_drop": 0.3
+  },
+  "mistake_weights": {
+    "shrug": 1.0,
+    "elbow_flare": 1.0,
+    "elbow_forward": 0.7,
+    "body_sway": 0.8,
+    "leg_drive": 0.4
+  },
+  "flag_at_probability": 0.5,
+  "mistake_thresholds": {
+    "shrug": 0.5,
+    "elbow_flare": 0.5,
+    "elbow_forward": 0.58,
+    "body_sway": 0.5,
+    "leg_drive": 0.62
+  },
+  "advice": {
+    "not_standing": "Stand up! Do bicep curls while standing, not sitting.",
+    "half_rep": "Curl higher \u2014 bring the weights all the way up.",
+    "too_fast": "Do it slower \u2014 control the lift.",
+    "too_slow": "Keep a steady pace \u2014 a bit too slow.",
+    "dropped_fast": "Lower the weight slowly \u2014 don't drop it.",
+    "uneven_arms": "Lift both arms evenly at the same time.",
+    "shrug": "Relax your shoulders \u2014 don't shrug up.",
+    "elbow_flare": "Keep your elbows close to your body \u2014 don't flare out.",
+    "elbow_forward": "Keep your elbows pinned to your sides \u2014 don't swing forward.",
+    "body_sway": "Keep your body still \u2014 don't lean or swing.",
+    "leg_drive": "Keep your knees still \u2014 don't bounce with your legs.",
+    "not_curl_pose": "Keep your elbows down by your sides \u2014 don't lift arms out to flex.",
+    "legs_apart": "Keep your feet shoulder-width apart \u2014 don't stand too wide.",
+    "elbow_away": "Keep your elbows close to your body \u2014 don't flare out."
+  }
+}

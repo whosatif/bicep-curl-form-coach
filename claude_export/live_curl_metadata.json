@@ -1,0 +1,415 @@
+{
+  "video": {
+    "file": "live_curl.mp4",
+    "width_px": 640,
+    "height_px": 480,
+    "fps": 28.629,
+    "container_fps": 28.629,
+    "total_frames": 1736,
+    "duration_s": 60.602,
+    "body_detected_fraction": 0.9816
+  },
+  "models": {
+    "mediapipe_task": "pose_landmarker_full.task",
+    "onnx_model": "curl_front (1).onnx",
+    "view": "front",
+    "judging_arms": [
+      "l",
+      "r"
+    ]
+  },
+  "thresholds_used": {
+    "DOWN_DEG": 150,
+    "UP_DEG": 125,
+    "HALF_REP_ABOVE": 75,
+    "TOO_FAST_S": 1.4,
+    "TOO_SLOW_S": 4.8,
+    "DROP_RATIO": 0.6,
+    "NET_FLAG_AT": 0.35,
+    "THRESH": {
+      "uarm": [
+        25,
+        38
+      ],
+      "travel": [
+        0.15,
+        0.25
+      ],
+      "shrug": [
+        0.04,
+        0.07
+      ],
+      "swing": [
+        5,
+        8
+      ],
+      "uneven": [
+        12,
+        20
+      ],
+      "thigh": [
+        25,
+        45
+      ]
+    }
+  },
+  "landmark_indices": {
+    "ear_l": 7,
+    "ear_r": 8,
+    "sh_l": 11,
+    "sh_r": 12,
+    "el_l": 13,
+    "el_r": 14,
+    "wr_l": 15,
+    "wr_r": 16,
+    "hip_l": 23,
+    "hip_r": 24,
+    "kn_l": 25,
+    "kn_r": 26,
+    "an_l": 27,
+    "an_r": 28
+  },
+  "channels_order": [
+    "elbowL",
+    "elbowR",
+    "shrug",
+    "flareL",
+    "flareR",
+    "fwdL",
+    "fwdR",
+    "sway",
+    "side_lean",
+    "lean_z",
+    "knee",
+    "hip_drop"
+  ],
+  "mistakes_order": [
+    "shrug",
+    "elbow_flare",
+    "elbow_forward",
+    "body_sway",
+    "leg_drive"
+  ],
+  "signal_summary": {
+    "elbow_avg_deg": {
+      "min": 60.68,
+      "p5": 86.42,
+      "median": 138.83,
+      "p95": 159.24,
+      "max": 171.42
+    },
+    "upper_arm_deg_max_p95": 88.39,
+    "torso_tilt_deg_median": 8.16
+  },
+  "set_notes": [
+    "Standing - ok."
+  ],
+  "counted_reps": [
+    {
+      "rep": 1,
+      "start_s": 6.881,
+      "end_s": 9.745,
+      "dur_s": 2.864,
+      "seen": 1.0,
+      "best_elbow_deg": 119.57,
+      "uarm_deg": 55.06,
+      "travel": 0.295,
+      "travel_dir": "forward/back",
+      "shrug": 0.051,
+      "swing_deg": 9.1,
+      "lift_lower_s": [
+        1.606,
+        1.258
+      ],
+      "rule_flags": [
+        {
+          "name": "half_rep",
+          "level": 2,
+          "msg": "half rep - curl higher (best elbow angle 120 deg)"
+        },
+        {
+          "name": "elbow_away",
+          "level": 2,
+          "msg": "upper arm leaves the body (55 deg)"
+        },
+        {
+          "name": "elbow_moving",
+          "level": 2,
+          "msg": "elbow moved 0.29 torso lengths, forward/back (weak from this camera angle)"
+        },
+        {
+          "name": "shrug",
+          "level": 1,
+          "msg": "shoulders rising toward ears (0.05)"
+        },
+        {
+          "name": "body_swing",
+          "level": 2,
+          "msg": "body swinging (9 deg tilt change)"
+        }
+      ],
+      "onnx_probs": {
+        "shrug": 0.0003,
+        "elbow_flare": 0.0316,
+        "elbow_forward": 0.0,
+        "body_sway": 0.9994,
+        "leg_drive": 0.0
+      }
+    },
+    {
+      "rep": 2,
+      "start_s": 40.937,
+      "end_s": 41.775,
+      "dur_s": 0.838,
+      "seen": 0.96,
+      "best_elbow_deg": 83.82,
+      "uarm_deg": 43.29,
+      "travel": 0.299,
+      "travel_dir": "forward/back",
+      "shrug": 0.004,
+      "swing_deg": 5.81,
+      "lift_lower_s": [
+        0.314,
+        0.524
+      ],
+      "rule_flags": [
+        {
+          "name": "too_fast",
+          "level": 2,
+          "msg": "rep too fast (0.8 s)"
+        },
+        {
+          "name": "half_rep",
+          "level": 2,
+          "msg": "half rep - curl higher (best elbow angle 84 deg)"
+        },
+        {
+          "name": "elbow_away",
+          "level": 2,
+          "msg": "upper arm leaves the body (43 deg)"
+        },
+        {
+          "name": "elbow_moving",
+          "level": 2,
+          "msg": "elbow moved 0.30 torso lengths, forward/back (weak from this camera angle)"
+        },
+        {
+          "name": "body_swing",
+          "level": 1,
+          "msg": "body swinging (6 deg tilt change)"
+        }
+      ],
+      "onnx_probs": {
+        "shrug": 0.0719,
+        "elbow_flare": 0.0049,
+        "elbow_forward": 0.2824,
+        "body_sway": 0.0036,
+        "leg_drive": 0.0
+      }
+    },
+    {
+      "rep": 3,
+      "start_s": 42.229,
+      "end_s": 43.103,
+      "dur_s": 0.874,
+      "seen": 0.885,
+      "best_elbow_deg": 84.48,
+      "uarm_deg": 56.59,
+      "travel": 0.309,
+      "travel_dir": "forward/back",
+      "shrug": 0.01,
+      "swing_deg": 3.59,
+      "lift_lower_s": [
+        0.454,
+        0.42
+      ],
+      "rule_flags": [
+        {
+          "name": "too_fast",
+          "level": 2,
+          "msg": "rep too fast (0.9 s)"
+        },
+        {
+          "name": "half_rep",
+          "level": 2,
+          "msg": "half rep - curl higher (best elbow angle 84 deg)"
+        },
+        {
+          "name": "elbow_away",
+          "level": 2,
+          "msg": "upper arm leaves the body (57 deg)"
+        },
+        {
+          "name": "elbow_moving",
+          "level": 2,
+          "msg": "elbow moved 0.31 torso lengths, forward/back (weak from this camera angle)"
+        }
+      ],
+      "onnx_probs": {
+        "shrug": 0.1796,
+        "elbow_flare": 0.0021,
+        "elbow_forward": 0.5911,
+        "body_sway": 0.0033,
+        "leg_drive": 0.0002
+      }
+    },
+    {
+      "rep": 4,
+      "start_s": 43.452,
+      "end_s": 44.255,
+      "dur_s": 0.803,
+      "seen": 1.0,
+      "best_elbow_deg": 83.3,
+      "uarm_deg": 49.59,
+      "travel": 0.285,
+      "travel_dir": "forward/back",
+      "shrug": 0.013,
+      "swing_deg": 10.54,
+      "lift_lower_s": [
+        0.419,
+        0.384
+      ],
+      "rule_flags": [
+        {
+          "name": "too_fast",
+          "level": 2,
+          "msg": "rep too fast (0.8 s)"
+        },
+        {
+          "name": "half_rep",
+          "level": 2,
+          "msg": "half rep - curl higher (best elbow angle 83 deg)"
+        },
+        {
+          "name": "elbow_away",
+          "level": 2,
+          "msg": "upper arm leaves the body (50 deg)"
+        },
+        {
+          "name": "elbow_moving",
+          "level": 2,
+          "msg": "elbow moved 0.29 torso lengths, forward/back (weak from this camera angle)"
+        },
+        {
+          "name": "body_swing",
+          "level": 2,
+          "msg": "body swinging (11 deg tilt change)"
+        }
+      ],
+      "onnx_probs": {
+        "shrug": 0.8581,
+        "elbow_flare": 0.0044,
+        "elbow_forward": 0.8808,
+        "body_sway": 0.0198,
+        "leg_drive": 0.0
+      }
+    },
+    {
+      "rep": 5,
+      "start_s": 44.605,
+      "end_s": 45.722,
+      "dur_s": 1.117,
+      "seen": 1.0,
+      "best_elbow_deg": 93.73,
+      "uarm_deg": 55.8,
+      "travel": 0.352,
+      "travel_dir": "forward/back",
+      "shrug": 0.031,
+      "swing_deg": 7.04,
+      "lift_lower_s": [
+        0.558,
+        0.559
+      ],
+      "rule_flags": [
+        {
+          "name": "too_fast",
+          "level": 2,
+          "msg": "rep too fast (1.1 s)"
+        },
+        {
+          "name": "half_rep",
+          "level": 2,
+          "msg": "half rep - curl higher (best elbow angle 94 deg)"
+        },
+        {
+          "name": "elbow_away",
+          "level": 2,
+          "msg": "upper arm leaves the body (56 deg)"
+        },
+        {
+          "name": "elbow_moving",
+          "level": 2,
+          "msg": "elbow moved 0.35 torso lengths, forward/back (weak from this camera angle)"
+        },
+        {
+          "name": "body_swing",
+          "level": 1,
+          "msg": "body swinging (7 deg tilt change)"
+        }
+      ],
+      "onnx_probs": {
+        "shrug": 0.0465,
+        "elbow_flare": 0.3914,
+        "elbow_forward": 0.0924,
+        "body_sway": 0.0061,
+        "leg_drive": 0.9865
+      }
+    },
+    {
+      "rep": 6,
+      "start_s": 45.862,
+      "end_s": 53.547,
+      "dur_s": 7.685,
+      "seen": 1.0,
+      "best_elbow_deg": 82.7,
+      "uarm_deg": 164.4,
+      "travel": 0.899,
+      "travel_dir": "up/down",
+      "shrug": 0.114,
+      "swing_deg": 6.94,
+      "lift_lower_s": [
+        0.594,
+        7.091
+      ],
+      "rule_flags": [
+        {
+          "name": "too_slow",
+          "level": 2,
+          "msg": "rep very slow (7.7 s)"
+        },
+        {
+          "name": "half_rep",
+          "level": 2,
+          "msg": "half rep - curl higher (best elbow angle 83 deg)"
+        },
+        {
+          "name": "elbow_away",
+          "level": 2,
+          "msg": "upper arm leaves the body (164 deg)"
+        },
+        {
+          "name": "elbow_moving",
+          "level": 2,
+          "msg": "elbow moved 0.90 torso lengths, up/down"
+        },
+        {
+          "name": "shrug",
+          "level": 2,
+          "msg": "shoulders rising toward ears (0.11)"
+        },
+        {
+          "name": "body_swing",
+          "level": 1,
+          "msg": "body swinging (7 deg tilt change)"
+        }
+      ],
+      "onnx_probs": {
+        "shrug": 0.0152,
+        "elbow_flare": 0.2341,
+        "elbow_forward": 0.3717,
+        "body_sway": 0.8383,
+        "leg_drive": 0.0032
+      }
+    }
+  ]
+}

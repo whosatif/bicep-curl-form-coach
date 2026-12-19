@@ -1,0 +1,1770 @@
+person,set_id,view,arm,rep_index,start_s,end_s,dur_s,best_elbow_deg,dataset_label,half_rep,too_fast,too_slow,dropped_fast,arm_swing,body_sway,shrug,leg_drive,mistakes
+subject_001,subject_001_bad_front,front,R,0,0.0,1.67,1.67,84.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,L,1,2.6,3.67,1.07,71.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,R,2,4.47,5.87,1.4,73.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,L,3,6.87,8.0,1.13,72.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,R,4,8.8,9.67,0.87,82.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,R,5,9.67,10.2,0.53,100.5,bad,1,1,0,0,0,0,1,0,"half_rep, too_fast, shrug"
+subject_001,subject_001_bad_front,front,L,6,11.07,12.2,1.13,89.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,R,7,13.07,14.33,1.26,85.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,L,8,15.4,16.4,1.0,81.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,R,9,17.27,18.47,1.2,89.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,L,10,19.53,20.53,1.0,77.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_bad_front,front,R,11,21.53,22.8,1.27,105.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_001,subject_001_bad_front,front,L,12,23.73,24.73,1.0,73.7,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_001,subject_001_bad_front,front,R,13,25.73,27.0,1.27,92.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_001,subject_001_bad_front,front,L,14,28.13,29.07,0.94,95.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_bad_front,front,R,0,3.07,4.0,0.93,101.3,bad,1,0,0,1,0,0,0,1,"half_rep, dropped_fast, leg_drive"
+subject_002,subject_002_bad_front,front,R,1,7.67,8.4,0.73,99.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_002,subject_002_bad_front,front,R,2,12.07,12.67,0.6,92.0,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_002,subject_002_bad_front,front,L,3,14.33,15.27,0.94,72.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_bad_front,front,R,4,16.73,17.8,1.07,75.4,bad,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_002,subject_002_bad_front,front,L,5,19.2,20.2,1.0,28.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_bad_front,front,L,6,24.13,24.87,0.74,91.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_002,subject_002_bad_front,front,L,7,28.47,29.53,1.06,75.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_bad_front,front,R,0,0.27,1.27,1.0,88.4,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_003,subject_003_bad_front,front,L,1,2.2,3.47,1.27,86.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_bad_front,front,R,2,4.27,5.33,1.06,86.5,bad,0,0,0,0,0,0,1,0,shrug
+subject_003,subject_003_bad_front,front,L,3,6.27,7.4,1.13,84.1,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_003,subject_003_bad_front,front,R,4,8.33,9.2,0.87,93.6,bad,1,0,0,0,0,0,0,1,"half_rep, leg_drive"
+subject_003,subject_003_bad_front,front,L,5,10.2,11.33,1.13,90.9,bad,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_003,subject_003_bad_front,front,R,6,12.27,13.13,0.86,83.6,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_003,subject_003_bad_front,front,L,7,14.2,15.2,1.0,95.1,bad,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_003,subject_003_bad_front,front,R,8,16.07,17.0,0.93,92.6,bad,1,0,0,0,0,0,0,0,half_rep
+subject_003,subject_003_bad_front,front,L,9,17.93,18.93,1.0,91.0,bad,1,0,0,1,0,1,1,1,"half_rep, dropped_fast, body_sway, shrug, leg_drive"
+subject_003,subject_003_bad_front,front,R,10,19.73,20.8,1.07,84.0,bad,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_003,subject_003_bad_front,front,L,11,21.47,22.6,1.13,98.7,bad,1,0,0,1,0,0,0,1,"half_rep, dropped_fast, leg_drive"
+subject_003,subject_003_bad_front,front,L,12,25.07,26.07,1.0,89.1,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_003,subject_003_bad_front,front,R,13,26.8,27.87,1.07,92.9,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_003,subject_003_bad_front,front,L,14,28.67,29.6,0.93,93.7,bad,1,0,0,0,0,0,1,1,"half_rep, shrug, leg_drive"
+subject_004,subject_004_bad_front,front,R,0,0.13,1.93,1.8,67.5,bad,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_004,subject_004_bad_front,front,L,1,3.07,4.47,1.4,53.9,bad,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_004,subject_004_bad_front,front,R,2,5.87,8.07,2.2,71.9,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_bad_front,front,L,3,10.4,12.07,1.67,55.2,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_004,subject_004_bad_front,front,R,4,14.0,15.67,1.67,76.3,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_004,subject_004_bad_front,front,L,5,17.27,19.2,1.93,49.4,bad,0,0,0,0,0,1,0,0,body_sway
+subject_004,subject_004_bad_front,front,R,6,21.47,23.13,1.66,79.0,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_004,subject_004_bad_front,front,L,7,24.67,26.6,1.93,48.3,bad,0,0,0,0,0,1,0,0,body_sway
+subject_004,subject_004_bad_front,front,R,8,28.33,30.0,1.67,68.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_front,front,L,0,3.2,5.6,2.4,67.7,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_005,subject_005_bad_front,front,R,1,3.47,4.33,0.86,41.6,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_005,subject_005_bad_front,front,R,2,5.0,6.8,1.8,79.2,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_005,subject_005_bad_front,front,L,3,6.93,7.73,0.8,75.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_005,subject_005_bad_front,front,L,4,7.93,9.93,2.0,55.9,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_005,subject_005_bad_front,front,R,5,8.27,9.0,0.73,25.1,bad,0,1,0,0,1,0,1,0,"too_fast, arm_swing, shrug"
+subject_005,subject_005_bad_front,front,L,6,9.93,11.07,1.14,34.8,bad,0,0,0,1,1,1,0,0,"dropped_fast, arm_swing, body_sway"
+subject_005,subject_005_bad_front,front,R,7,10.8,11.67,0.87,70.7,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_005,subject_005_bad_front,front,L,8,11.67,12.8,1.13,58.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_front,front,L,9,13.0,14.53,1.53,52.3,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_005,subject_005_bad_front,front,R,10,13.33,14.53,1.2,77.9,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_005,subject_005_bad_front,front,L,11,15.2,18.13,2.93,65.0,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_005,subject_005_bad_front,front,L,12,18.33,19.47,1.14,28.0,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_005,subject_005_bad_front,front,R,13,18.67,19.73,1.06,28.8,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_005,subject_005_bad_front,front,L,14,19.67,21.87,2.2,73.5,bad,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_bad_front,front,L,15,23.4,26.0,2.6,51.6,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_005,subject_005_bad_front,front,R,16,23.47,24.73,1.26,41.3,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_005,subject_005_bad_front,front,L,17,27.47,29.8,2.33,62.5,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_005,subject_005_bad_front,front,R,18,28.67,29.8,1.13,25.3,bad,0,0,0,0,0,0,1,0,shrug
+subject_006,subject_006_bad_front,front,R,0,0.6,1.47,0.87,97.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_006,subject_006_bad_front,front,L,1,2.4,3.4,1.0,54.4,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_bad_front,front,R,2,4.53,5.4,0.87,89.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_front,front,L,3,6.27,7.33,1.06,82.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_front,front,R,4,8.27,9.13,0.86,89.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_front,front,L,5,10.0,10.87,0.87,57.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_front,front,R,6,12.0,12.93,0.93,95.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_006,subject_006_bad_front,front,L,7,14.07,14.67,0.6,87.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_006,subject_006_bad_front,front,R,8,15.8,16.67,0.87,84.4,bad,0,0,0,0,0,0,1,0,shrug
+subject_006,subject_006_bad_front,front,L,9,17.87,18.47,0.6,85.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_006,subject_006_bad_front,front,R,10,19.53,20.53,1.0,87.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_front,front,L,11,21.47,22.33,0.86,83.5,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_bad_front,front,R,12,23.47,24.47,1.0,90.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_006,subject_006_bad_front,front,L,13,25.67,26.33,0.66,85.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_006,subject_006_bad_front,front,L,14,29.27,30.07,0.8,82.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,0,0.67,1.2,0.53,90.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_front,front,L,1,1.87,2.47,0.6,85.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,2,1.93,2.47,0.54,78.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,3,3.13,3.8,0.67,83.6,bad,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_007,subject_007_bad_front,front,L,4,4.53,5.07,0.54,57.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,5,4.53,5.07,0.54,82.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,6,5.87,6.4,0.53,94.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_front,front,L,7,8.4,9.0,0.6,67.5,bad,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_007,subject_007_bad_front,front,R,8,8.47,9.07,0.6,90.1,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_007,subject_007_bad_front,front,L,9,9.73,10.33,0.6,87.0,bad,0,1,0,0,1,1,0,0,"too_fast, arm_swing, body_sway"
+subject_007,subject_007_bad_front,front,R,10,9.8,10.33,0.53,81.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,11,11.27,11.8,0.53,85.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,L,12,12.6,13.2,0.6,77.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,R,13,12.67,13.2,0.53,86.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,L,14,14.0,14.6,0.6,72.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_front,front,L,15,16.6,17.27,0.67,95.8,bad,1,1,0,0,1,1,0,0,"half_rep, too_fast, arm_swing, body_sway"
+subject_007,subject_007_bad_front,front,R,16,16.67,17.27,0.6,92.5,bad,1,1,0,0,1,0,0,0,"half_rep, too_fast, arm_swing"
+subject_007,subject_007_bad_front,front,L,17,18.07,18.73,0.66,96.2,bad,1,1,0,0,0,1,0,0,"half_rep, too_fast, body_sway"
+subject_007,subject_007_bad_front,front,L,18,23.73,24.27,0.54,105.6,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_007,subject_007_bad_front,front,R,19,23.73,24.27,0.54,98.4,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_008,subject_008_bad_front,front,L,0,1.53,2.2,0.67,64.4,bad,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_008,subject_008_bad_front,front,R,1,2.8,3.4,0.6,104.0,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_008,subject_008_bad_front,front,L,2,4.07,4.67,0.6,95.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,L,3,6.33,6.93,0.6,87.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_front,front,R,4,7.53,8.07,0.54,96.3,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_008,subject_008_bad_front,front,L,5,8.8,9.4,0.6,84.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_front,front,R,6,9.93,10.6,0.67,91.7,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_008,subject_008_bad_front,front,L,7,11.2,11.87,0.67,105.9,bad,1,1,0,0,0,1,1,0,"half_rep, too_fast, body_sway, shrug"
+subject_008,subject_008_bad_front,front,R,8,12.4,13.0,0.6,94.7,bad,1,1,0,1,0,0,0,1,"half_rep, too_fast, dropped_fast, leg_drive"
+subject_008,subject_008_bad_front,front,L,9,13.67,14.27,0.6,96.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,R,10,14.8,15.4,0.6,91.4,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_008,subject_008_bad_front,front,L,11,18.6,19.27,0.67,104.0,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,R,12,19.87,20.53,0.66,109.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,L,13,21.13,21.67,0.54,100.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,L,14,23.53,24.07,0.54,82.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_front,front,L,15,26.0,26.6,0.6,91.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,R,16,27.2,27.8,0.6,111.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_front,front,R,17,29.6,30.13,0.53,95.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_009,subject_009_bad_front,front,L,0,0.0,0.6,0.6,80.4,bad,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_009,subject_009_bad_front,front,R,1,0.0,0.67,0.67,83.0,bad,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_009,subject_009_bad_front,front,R,2,1.13,2.27,1.14,90.8,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,L,3,1.2,2.2,1.0,77.9,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_front,front,R,4,2.73,4.0,1.27,83.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_front,front,L,5,2.8,3.93,1.13,76.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_front,front,R,6,4.47,5.73,1.26,68.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_front,front,L,7,4.53,5.8,1.27,53.5,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_front,front,L,8,6.33,7.53,1.2,28.0,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_009,subject_009_bad_front,front,R,9,6.33,7.53,1.2,43.1,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_front,front,L,10,8.13,9.13,1.0,97.2,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,R,11,8.13,9.13,1.0,103.0,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,L,12,11.4,12.33,0.93,42.4,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,R,13,11.4,12.4,1.0,50.0,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,L,14,13.07,14.13,1.06,99.9,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,R,15,13.07,14.13,1.06,94.3,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,L,16,14.87,15.8,0.93,93.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_009,subject_009_bad_front,front,R,17,14.87,15.87,1.0,91.8,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,R,18,16.53,17.53,1.0,91.6,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,L,19,16.6,17.47,0.87,96.9,bad,1,0,0,0,1,1,0,0,"half_rep, arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,L,20,18.27,19.2,0.93,80.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_front,front,R,21,18.27,19.2,0.93,91.5,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,L,22,19.93,20.8,0.87,86.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_front,front,R,23,19.93,20.87,0.94,92.9,bad,1,0,0,1,1,0,0,0,"half_rep, dropped_fast, arm_swing"
+subject_009,subject_009_bad_front,front,L,24,21.6,22.47,0.87,93.2,bad,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_front,front,R,25,21.6,22.47,0.87,91.2,bad,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_front,front,L,26,23.27,24.27,1.0,95.6,bad,1,0,0,0,0,0,0,0,half_rep
+subject_009,subject_009_bad_front,front,R,27,23.27,24.33,1.06,85.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_front,front,R,28,24.93,25.87,0.94,52.8,bad,0,0,0,1,1,1,0,0,"dropped_fast, arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,L,29,25.0,25.87,0.87,64.0,bad,0,0,0,1,1,1,0,0,"dropped_fast, arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,L,30,26.73,27.6,0.87,102.6,bad,1,0,0,0,1,1,0,0,"half_rep, arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,R,31,26.73,27.6,0.87,93.7,bad,1,0,0,0,1,1,0,0,"half_rep, arm_swing, body_sway"
+subject_009,subject_009_bad_front,front,R,32,28.47,29.47,1.0,98.7,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_009,subject_009_bad_front,front,L,33,28.53,29.47,0.94,100.5,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_010,subject_010_bad_front,front,L,0,0.07,0.87,0.8,70.0,bad,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_010,subject_010_bad_front,front,R,1,1.93,2.87,0.94,73.6,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_bad_front,front,L,2,4.0,4.93,0.93,66.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_front,front,R,3,5.93,6.93,1.0,75.3,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_bad_front,front,L,4,7.93,9.07,1.14,74.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_front,front,R,5,9.93,11.07,1.14,77.1,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_bad_front,front,L,6,12.07,13.13,1.06,69.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_front,front,R,7,14.0,15.0,1.0,77.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_front,front,L,8,15.93,16.93,1.0,72.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_front,front,R,9,17.8,18.87,1.07,79.1,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_bad_front,front,L,10,19.6,20.67,1.07,79.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_front,front,R,11,21.47,22.6,1.13,78.7,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_bad_front,front,L,12,23.47,24.53,1.06,69.2,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_010,subject_010_bad_front,front,R,13,25.33,26.33,1.0,80.8,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_bad_front,front,L,14,27.2,28.27,1.07,75.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,R,0,0.67,1.67,1.0,76.2,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_011,subject_011_bad_front,front,L,1,2.07,3.13,1.06,63.9,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_011,subject_011_bad_front,front,R,2,3.6,4.47,0.87,86.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,L,3,5.07,6.07,1.0,86.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,R,4,6.67,7.47,0.8,74.5,bad,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_011,subject_011_bad_front,front,L,5,8.13,9.2,1.07,73.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,R,6,9.67,10.27,0.6,101.0,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_011,subject_011_bad_front,front,L,7,11.27,12.47,1.2,100.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_011,subject_011_bad_front,front,R,8,12.8,14.27,1.47,86.0,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_011,subject_011_bad_front,front,L,9,14.67,16.0,1.33,83.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,R,10,16.4,17.73,1.33,92.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_011,subject_011_bad_front,front,L,11,18.13,19.53,1.4,78.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,R,12,19.93,21.53,1.6,84.7,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_011,subject_011_bad_front,front,L,13,21.93,23.47,1.54,69.0,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_011,subject_011_bad_front,front,R,14,23.8,25.2,1.4,77.7,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_011,subject_011_bad_front,front,L,15,25.53,27.0,1.47,79.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_front,front,R,16,27.4,28.67,1.27,83.3,bad,0,0,0,0,0,0,1,0,shrug
+subject_011,subject_011_bad_front,front,L,17,29.0,30.07,1.07,66.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_front,front,R,0,0.67,1.6,0.93,87.7,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_012,subject_012_bad_front,front,L,1,2.67,3.67,1.0,32.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_front,front,R,2,4.8,5.73,0.93,90.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_front,front,L,3,6.73,7.87,1.14,93.1,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_front,front,R,4,8.6,9.53,0.93,88.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_front,front,L,5,10.67,11.53,0.86,87.2,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_012,subject_012_bad_front,front,R,6,12.53,13.4,0.87,97.8,bad,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_012,subject_012_bad_front,front,L,7,14.53,15.2,0.67,105.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_012,subject_012_bad_front,front,R,8,16.33,17.27,0.94,91.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_front,front,L,9,18.4,19.27,0.87,100.3,bad,1,0,0,1,0,0,0,1,"half_rep, dropped_fast, leg_drive"
+subject_012,subject_012_bad_front,front,L,10,22.53,23.67,1.14,90.3,bad,1,0,0,1,0,0,0,1,"half_rep, dropped_fast, leg_drive"
+subject_012,subject_012_bad_front,front,L,11,26.67,27.67,1.0,111.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_013,subject_013_bad_front,front,R,0,0.0,0.87,0.87,91.7,bad,1,0,0,0,0,0,1,1,"half_rep, shrug, leg_drive"
+subject_013,subject_013_bad_front,front,L,1,2.2,2.93,0.73,58.7,bad,0,1,0,0,1,0,1,0,"too_fast, arm_swing, shrug"
+subject_013,subject_013_bad_front,front,L,2,4.93,5.87,0.94,87.2,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_013,subject_013_bad_front,front,R,3,5.73,6.4,0.67,93.6,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_013,subject_013_bad_front,front,L,4,7.47,8.73,1.26,75.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_front,front,R,5,9.6,10.67,1.07,88.8,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_013,subject_013_bad_front,front,L,6,11.53,12.8,1.27,70.8,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_013,subject_013_bad_front,front,R,7,13.67,14.33,0.66,88.5,bad,0,1,0,0,0,1,1,0,"too_fast, body_sway, shrug"
+subject_013,subject_013_bad_front,front,L,8,14.4,15.4,1.0,65.3,bad,0,0,0,0,0,1,0,0,body_sway
+subject_013,subject_013_bad_front,front,L,9,15.87,16.67,0.8,82.3,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_013,subject_013_bad_front,front,R,10,15.87,17.87,2.0,65.5,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_013,subject_013_bad_front,front,L,11,16.73,17.27,0.54,81.8,bad,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_013,subject_013_bad_front,front,L,12,19.6,20.73,1.13,73.8,bad,0,0,0,1,1,1,0,1,"dropped_fast, arm_swing, body_sway, leg_drive"
+subject_013,subject_013_bad_front,front,R,13,20.13,21.07,0.94,87.4,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_013,subject_013_bad_front,front,R,14,21.73,22.47,0.74,85.2,bad,0,1,0,1,0,0,1,0,"too_fast, dropped_fast, shrug"
+subject_013,subject_013_bad_front,front,L,15,22.4,23.67,1.27,71.4,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_013,subject_013_bad_front,front,L,16,23.93,24.53,0.6,97.5,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_013,subject_013_bad_front,front,R,17,25.53,26.87,1.34,80.3,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_013,subject_013_bad_front,front,L,18,26.8,27.33,0.53,84.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_013,subject_013_bad_front,front,L,19,29.07,29.67,0.6,88.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_front,front,R,0,1.13,1.73,0.6,97.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_front,front,L,1,2.27,3.67,1.4,43.9,bad,0,0,0,1,0,0,1,1,"dropped_fast, shrug, leg_drive"
+subject_014,subject_014_bad_front,front,R,2,3.93,4.67,0.74,90.1,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_014,subject_014_bad_front,front,L,3,5.33,6.47,1.14,71.2,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_014,subject_014_bad_front,front,L,4,8.2,9.13,0.93,53.2,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_014,subject_014_bad_front,front,R,5,9.73,10.4,0.67,84.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_front,front,L,6,10.93,11.87,0.94,66.2,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_014,subject_014_bad_front,front,R,7,12.67,13.27,0.6,92.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_front,front,L,8,13.73,14.87,1.14,65.7,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_014,subject_014_bad_front,front,L,9,16.73,17.8,1.07,62.5,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_014,subject_014_bad_front,front,R,10,18.33,18.93,0.6,108.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_front,front,L,11,19.73,21.0,1.27,25.5,bad,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_014,subject_014_bad_front,front,R,12,21.2,21.87,0.67,97.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_front,front,L,13,22.4,23.47,1.07,49.8,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_014,subject_014_bad_front,front,R,14,24.0,24.67,0.67,70.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_front,front,L,15,25.53,26.13,0.6,71.0,bad,0,1,0,0,0,1,1,0,"too_fast, body_sway, shrug"
+subject_014,subject_014_bad_front,front,R,16,26.93,27.67,0.74,91.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_front,front,L,17,28.27,29.6,1.33,70.2,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_015,subject_015_bad_front,front,R,0,0.0,0.93,0.93,73.3,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_015,subject_015_bad_front,front,L,1,1.87,3.33,1.46,18.8,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_015,subject_015_bad_front,front,R,2,4.27,4.8,0.53,81.0,bad,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_015,subject_015_bad_front,front,L,3,4.67,5.27,0.6,86.0,bad,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_015,subject_015_bad_front,front,R,4,4.93,5.53,0.6,68.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_bad_front,front,L,5,6.67,8.13,1.46,47.0,bad,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_015,subject_015_bad_front,front,R,6,9.13,10.33,1.2,82.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,L,7,11.0,12.33,1.33,76.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,R,8,13.0,14.2,1.2,88.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,L,9,15.0,16.2,1.2,75.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,R,10,17.07,18.33,1.26,82.5,bad,0,0,0,0,0,0,1,0,shrug
+subject_015,subject_015_bad_front,front,L,11,19.4,20.8,1.4,71.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,R,12,21.8,23.13,1.33,83.7,bad,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_015,subject_015_bad_front,front,L,13,24.07,25.2,1.13,74.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,R,14,26.13,27.2,1.07,82.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_front,front,L,15,28.2,29.4,1.2,55.3,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_016,subject_016_bad_front,front,R,0,0.73,1.67,0.94,80.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,1,1.93,3.07,1.14,70.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,R,2,3.4,4.33,0.93,74.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,3,4.87,5.6,0.73,71.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,4,6.2,7.2,1.0,78.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,5,7.8,8.6,0.8,67.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,6,9.2,10.13,0.93,83.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,7,10.8,11.6,0.8,69.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,8,12.33,13.27,0.94,85.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,9,13.87,14.73,0.86,76.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,R,10,15.4,16.4,1.0,87.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,11,16.87,17.67,0.8,71.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,12,18.33,19.27,0.94,81.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,13,19.93,20.73,0.8,77.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,14,21.47,22.4,0.93,85.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,15,23.0,23.8,0.8,79.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,16,24.53,25.47,0.94,86.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,17,26.27,27.0,0.73,74.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_front,front,R,18,27.67,28.53,0.86,87.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_front,front,L,19,29.33,30.2,0.87,81.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_bad_front,front,L,0,5.4,6.13,0.73,108.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_bad_front,front,R,1,7.0,7.53,0.53,105.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_bad_front,front,R,2,9.8,10.47,0.67,99.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_bad_front,front,L,3,16.73,17.67,0.94,72.4,bad,0,0,0,0,0,0,1,0,shrug
+subject_017,subject_017_bad_front,front,R,4,18.53,19.13,0.6,93.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_bad_front,front,L,5,19.87,20.73,0.86,101.3,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_017,subject_017_bad_front,front,R,6,21.53,22.2,0.67,102.6,bad,1,1,0,0,1,0,0,0,"half_rep, too_fast, arm_swing"
+subject_017,subject_017_bad_front,front,L,7,23.0,23.73,0.73,75.8,bad,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_017,subject_017_bad_front,front,R,8,24.53,25.47,0.94,69.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_bad_front,front,R,9,27.93,28.73,0.8,82.7,bad,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_bad_front,front,L,10,29.47,30.4,0.93,102.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,L,0,2.87,3.87,1.0,86.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_front,front,R,1,4.53,6.13,1.6,76.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_front,front,L,2,7.2,8.27,1.07,95.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,3,8.93,9.8,0.87,87.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_front,front,L,4,10.6,11.6,1.0,91.6,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,5,12.33,13.07,0.74,82.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_018,subject_018_bad_front,front,L,6,14.0,15.07,1.07,95.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,7,15.8,16.67,0.87,86.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_front,front,L,8,17.53,18.53,1.0,96.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,9,19.33,20.13,0.8,78.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_018,subject_018_bad_front,front,L,10,21.0,22.07,1.07,96.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,11,22.73,23.6,0.87,76.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_front,front,L,12,24.33,25.33,1.0,98.1,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,13,26.0,26.93,0.93,90.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,L,14,27.8,28.87,1.07,96.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_018,subject_018_bad_front,front,R,15,29.6,30.47,0.87,86.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_front,front,L,16,31.33,32.33,1.0,96.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_019,subject_019_bad_front,front,R,0,0.8,1.53,0.73,107.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_front,front,L,1,2.2,2.93,0.73,105.9,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_019,subject_019_bad_front,front,R,2,3.53,4.47,0.94,95.6,bad,1,0,0,0,0,0,0,0,half_rep
+subject_019,subject_019_bad_front,front,R,3,6.4,7.2,0.8,98.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_front,front,L,4,7.87,9.0,1.13,96.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_019,subject_019_bad_front,front,R,5,9.4,10.27,0.87,89.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_front,front,L,6,10.93,11.8,0.87,98.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_019,subject_019_bad_front,front,R,7,12.53,13.27,0.74,92.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_front,front,R,8,15.07,16.0,0.93,86.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_front,front,R,9,17.73,18.6,0.87,90.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_019,subject_019_bad_front,front,R,10,20.53,21.47,0.94,87.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_bad_front,front,L,0,2.0,2.87,0.87,96.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_front,front,L,1,4.8,5.53,0.73,110.0,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,R,2,6.2,6.87,0.67,113.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,L,3,10.53,11.4,0.87,112.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_front,front,R,4,12.07,12.87,0.8,108.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,L,5,16.33,17.0,0.67,110.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,R,6,17.6,18.27,0.67,109.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,L,7,18.93,19.67,0.74,98.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,L,8,24.27,25.0,0.73,110.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_front,front,L,9,27.2,27.93,0.73,100.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_021,subject_021_bad_front,front,R,0,0.2,0.93,0.73,85.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,L,1,1.0,1.67,0.67,95.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_021,subject_021_bad_front,front,R,2,1.8,2.73,0.93,80.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,3,2.87,3.67,0.8,75.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,4,3.8,4.73,0.93,80.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,5,4.93,5.6,0.67,66.3,bad,0,1,0,0,0,0,1,1,"too_fast, shrug, leg_drive"
+subject_021,subject_021_bad_front,front,R,6,5.8,6.73,0.93,80.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,7,6.87,7.67,0.8,74.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,8,7.8,8.67,0.87,83.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,9,9.07,9.8,0.73,73.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,10,9.87,10.67,0.8,82.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,L,11,10.87,11.6,0.73,83.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,12,11.8,12.73,0.93,81.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,13,12.93,13.67,0.74,87.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,14,13.8,14.6,0.8,81.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,L,15,14.93,15.73,0.8,79.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,16,15.87,16.87,1.0,82.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,17,16.93,17.73,0.8,71.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,18,17.87,18.8,0.93,77.2,bad,0,0,0,0,0,0,1,0,shrug
+subject_021,subject_021_bad_front,front,L,19,19.0,19.67,0.67,81.7,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,20,19.8,20.73,0.93,82.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,21,20.93,21.6,0.67,91.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_021,subject_021_bad_front,front,R,22,21.87,22.73,0.86,95.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_021,subject_021_bad_front,front,L,23,23.0,23.67,0.67,75.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,24,23.87,24.8,0.93,90.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,25,24.93,25.67,0.74,80.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,26,25.87,26.67,0.8,81.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,L,27,26.8,27.47,0.67,80.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_front,front,R,28,27.67,28.53,0.86,81.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_front,front,L,29,28.6,29.33,0.73,73.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_front,front,L,0,0.0,0.67,0.67,96.3,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,1,0.6,1.4,0.8,88.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_front,front,L,2,1.33,2.07,0.74,98.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,3,2.0,2.73,0.73,91.8,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,L,4,2.73,3.47,0.74,99.7,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,5,3.4,4.2,0.8,92.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,L,6,4.13,4.87,0.74,95.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,7,4.8,5.6,0.8,86.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_front,front,L,8,5.53,6.33,0.8,92.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,9,6.2,7.07,0.87,90.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,10,7.0,7.67,0.67,95.5,bad,1,1,0,1,0,0,0,1,"half_rep, too_fast, dropped_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,11,7.6,8.53,0.93,90.3,bad,1,0,0,0,0,0,1,1,"half_rep, shrug, leg_drive"
+subject_022,subject_022_bad_front,front,L,12,8.47,9.27,0.8,98.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,13,9.2,10.07,0.87,94.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,14,10.07,10.8,0.73,97.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,15,10.73,11.6,0.87,88.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_front,front,L,16,11.6,12.33,0.73,96.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,17,12.13,13.0,0.87,91.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,18,13.0,13.8,0.8,84.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_front,front,R,19,13.73,14.6,0.87,87.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_front,front,L,20,14.53,15.33,0.8,92.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,21,15.13,16.13,1.0,88.5,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_bad_front,front,L,22,16.0,16.8,0.8,90.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,23,16.6,17.53,0.93,94.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,24,17.47,18.27,0.8,92.5,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,25,18.13,19.07,0.94,88.2,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_022,subject_022_bad_front,front,L,26,18.93,19.73,0.8,92.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,27,19.6,20.53,0.93,86.6,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_022,subject_022_bad_front,front,L,28,20.4,21.13,0.73,95.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,29,21.0,21.93,0.93,90.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,30,21.8,22.67,0.87,91.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,R,31,22.53,23.33,0.8,98.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,L,32,23.27,24.07,0.8,92.0,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,33,23.93,24.8,0.87,90.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,34,24.73,25.53,0.8,93.6,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,35,25.33,26.2,0.87,94.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_front,front,L,36,26.13,26.93,0.8,92.3,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_022,subject_022_bad_front,front,R,37,26.87,27.73,0.86,88.9,bad,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_022,subject_022_bad_front,front,L,38,27.67,28.47,0.8,97.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_front,front,R,39,28.33,29.27,0.94,81.5,bad,0,0,0,0,0,0,0,1,leg_drive
+subject_023,subject_023_bad_front,front,R,0,0.0,1.4,1.4,84.6,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_023,subject_023_bad_front,front,L,1,3.13,4.2,1.07,70.9,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_023,subject_023_bad_front,front,R,2,6.2,7.4,1.2,83.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_front,front,L,3,9.27,10.27,1.0,70.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_front,front,R,4,11.93,13.2,1.27,77.3,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_023,subject_023_bad_front,front,L,5,15.47,16.33,0.86,71.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_front,front,R,6,18.33,19.73,1.4,80.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_front,front,L,7,21.8,22.8,1.0,69.5,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_023,subject_023_bad_front,front,R,8,24.73,25.93,1.2,76.6,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_023,subject_023_bad_front,front,L,9,28.07,29.07,1.0,69.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_front,front,R,10,31.2,32.53,1.33,75.2,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_023,subject_023_bad_front,front,L,11,34.4,35.6,1.2,63.9,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_024,subject_024_bad_front,front,R,0,0.2,1.27,1.07,85.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_front,front,L,1,2.6,3.47,0.87,78.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_front,front,R,2,4.53,5.73,1.2,100.2,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_024,subject_024_bad_front,front,L,3,6.8,7.73,0.93,96.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_front,front,R,4,9.4,10.53,1.13,97.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_front,front,L,5,11.87,13.07,1.2,77.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_front,front,R,6,14.13,15.47,1.34,97.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_front,front,L,7,16.47,17.53,1.06,76.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_front,front,R,8,18.6,20.07,1.47,85.0,bad,0,0,0,0,0,1,0,0,body_sway
+subject_024,subject_024_bad_front,front,L,9,21.0,22.0,1.0,81.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_front,front,R,10,23.0,24.27,1.27,88.8,bad,0,0,0,0,0,1,0,0,body_sway
+subject_024,subject_024_bad_front,front,L,11,25.53,26.33,0.8,82.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_bad_front,front,R,12,27.33,28.53,1.2,88.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_front,front,L,13,29.67,30.53,0.86,83.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_bad_front,front,L,0,2.73,3.4,0.67,81.7,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_026,subject_026_bad_front,front,L,1,4.73,5.27,0.54,91.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_026,subject_026_bad_front,front,L,2,6.6,7.4,0.8,87.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_026,subject_026_bad_front,front,L,3,10.67,11.47,0.8,86.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_026,subject_026_bad_front,front,R,4,12.8,13.33,0.53,99.0,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_026,subject_026_bad_front,front,L,5,14.4,15.2,0.8,69.8,bad,0,1,0,0,1,1,0,1,"too_fast, arm_swing, body_sway, leg_drive"
+subject_026,subject_026_bad_front,front,R,6,16.33,17.07,0.74,97.5,bad,1,1,0,0,0,1,0,0,"half_rep, too_fast, body_sway"
+subject_026,subject_026_bad_front,front,L,7,18.2,19.13,0.93,32.6,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_026,subject_026_bad_front,front,L,8,22.27,23.33,1.06,71.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_bad_front,front,L,9,26.33,27.0,0.67,81.6,bad,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_001,subject_001_good_front,front,R,0,1.2,2.47,1.27,83.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,1,3.47,4.4,0.93,86.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,2,5.2,6.33,1.13,81.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,3,7.27,8.2,0.93,33.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,4,9.2,10.33,1.13,77.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,5,11.33,12.27,0.94,48.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,6,13.2,14.33,1.13,86.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,7,15.4,16.4,1.0,27.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,8,17.33,18.53,1.2,81.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,9,19.4,20.47,1.07,46.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,10,21.4,22.53,1.13,88.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,11,23.47,24.4,0.93,81.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,12,25.27,26.4,1.13,88.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,L,13,27.33,28.33,1.0,46.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_front,front,R,14,29.13,30.27,1.14,88.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_front,front,R,0,1.27,3.53,2.26,77.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_front,front,L,1,5.6,7.93,2.33,52.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_front,front,R,2,9.8,11.6,1.8,78.4,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_002,subject_002_good_front,front,L,3,13.8,15.93,2.13,62.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_front,front,R,4,17.6,20.0,2.4,72.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_front,front,L,5,22.13,24.53,2.4,72.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_front,front,R,6,26.2,28.33,2.13,72.3,good,0,0,0,0,0,0,0,1,leg_drive
+subject_003,subject_003_good_front,front,R,0,0.27,1.87,1.6,99.9,good,1,0,0,0,0,0,0,1,"half_rep, leg_drive"
+subject_003,subject_003_good_front,front,L,1,2.4,4.0,1.6,80.3,good,0,0,0,1,0,0,1,1,"dropped_fast, shrug, leg_drive"
+subject_003,subject_003_good_front,front,R,2,4.6,5.73,1.13,102.8,good,1,0,0,1,0,0,0,1,"half_rep, dropped_fast, leg_drive"
+subject_003,subject_003_good_front,front,L,3,6.87,8.8,1.93,81.6,good,0,0,0,1,0,0,1,1,"dropped_fast, shrug, leg_drive"
+subject_003,subject_003_good_front,front,R,4,9.47,11.13,1.66,98.2,good,1,0,0,1,0,0,0,1,"half_rep, dropped_fast, leg_drive"
+subject_003,subject_003_good_front,front,L,5,11.87,13.67,1.8,76.6,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_003,subject_003_good_front,front,R,6,14.87,16.13,1.26,101.1,good,1,0,0,0,0,0,0,1,"half_rep, leg_drive"
+subject_003,subject_003_good_front,front,L,7,16.87,18.67,1.8,72.6,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_003,subject_003_good_front,front,R,8,19.33,21.33,2.0,88.4,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_003,subject_003_good_front,front,L,9,22.07,23.73,1.66,81.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_003,subject_003_good_front,front,L,10,27.07,28.8,1.73,83.8,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,R,0,1.0,3.07,2.07,80.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,L,1,4.8,6.8,2.0,57.2,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,R,2,8.53,10.6,2.07,66.2,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,L,3,12.13,14.07,1.94,54.5,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,R,4,15.73,17.87,2.14,79.4,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,L,5,19.47,21.27,1.8,47.9,good,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_004,subject_004_good_front,front,R,6,22.93,24.93,2.0,81.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_front,front,L,7,26.27,28.2,1.93,44.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,L,0,1.07,2.2,1.13,48.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,R,1,1.33,2.27,0.94,75.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,L,2,2.33,2.93,0.6,94.9,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_005,subject_005_good_front,front,R,3,3.8,4.73,0.93,86.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_005,subject_005_good_front,front,L,4,6.33,7.47,1.14,58.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,R,5,8.93,10.07,1.14,75.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,L,6,11.6,12.8,1.2,65.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,R,7,14.2,14.93,0.73,83.4,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_005,subject_005_good_front,front,L,8,16.73,17.73,1.0,49.4,good,0,0,0,0,0,1,0,0,body_sway
+subject_005,subject_005_good_front,front,R,9,16.73,18.13,1.4,47.4,good,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_005,subject_005_good_front,front,L,10,18.0,18.6,0.6,45.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_005,subject_005_good_front,front,R,11,19.27,20.07,0.8,64.9,good,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_005,subject_005_good_front,front,L,12,22.0,23.07,1.07,42.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_front,front,L,13,23.47,24.13,0.66,87.4,good,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_005,subject_005_good_front,front,R,14,24.2,25.53,1.33,77.2,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_005,subject_005_good_front,front,R,15,26.87,27.67,0.8,95.3,good,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_005,subject_005_good_front,front,L,16,27.0,28.0,1.0,59.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,R,0,0.8,1.73,0.93,81.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,1,2.4,3.27,0.87,65.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,R,2,4.0,4.87,0.87,78.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,3,5.67,6.53,0.86,64.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,R,4,7.27,8.2,0.93,75.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,5,8.87,9.8,0.93,67.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,R,6,10.47,11.4,0.93,85.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,7,12.07,12.87,0.8,79.2,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_006,subject_006_good_front,front,R,8,13.67,14.6,0.93,77.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,9,15.33,16.2,0.87,84.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,R,10,16.93,17.93,1.0,78.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,11,18.6,19.4,0.8,78.6,good,0,1,0,0,0,0,0,0,too_fast
+subject_006,subject_006_good_front,front,R,12,20.2,21.2,1.0,84.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,13,21.93,22.73,0.8,81.5,good,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_006,subject_006_good_front,front,R,14,23.53,24.47,0.94,73.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,15,25.2,26.07,0.87,83.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,R,16,26.87,27.87,1.0,82.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_front,front,L,17,28.6,29.53,0.93,79.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_front,front,L,0,1.0,2.8,1.8,96.9,good,1,0,0,0,0,0,0,0,half_rep
+subject_007,subject_007_good_front,front,R,1,1.13,2.8,1.67,91.9,good,1,0,0,0,0,0,0,0,half_rep
+subject_007,subject_007_good_front,front,L,2,3.8,5.93,2.13,103.2,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_007,subject_007_good_front,front,R,3,3.87,5.93,2.06,99.6,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_007,subject_007_good_front,front,R,4,7.0,9.0,2.0,98.3,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_007,subject_007_good_front,front,L,5,7.07,9.0,1.93,102.8,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_007,subject_007_good_front,front,R,6,10.13,11.93,1.8,94.7,good,1,0,0,0,0,0,0,0,half_rep
+subject_007,subject_007_good_front,front,L,7,13.07,15.0,1.93,19.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_front,front,R,8,16.0,17.67,1.67,98.8,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_007,subject_007_good_front,front,L,9,18.87,20.73,1.86,53.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_007,subject_007_good_front,front,R,10,21.93,23.67,1.74,99.3,good,1,0,0,0,0,0,0,0,half_rep
+subject_007,subject_007_good_front,front,L,11,24.8,26.6,1.8,81.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_007,subject_007_good_front,front,R,12,27.6,29.4,1.8,104.8,good,1,0,0,0,0,0,0,0,half_rep
+subject_008,subject_008_good_front,front,R,0,0.47,1.67,1.2,69.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,L,1,2.73,4.0,1.27,47.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,R,2,5.13,6.2,1.07,73.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,L,3,7.33,8.67,1.34,80.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,R,4,9.73,10.87,1.14,84.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,L,5,12.13,13.2,1.07,68.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,R,6,14.27,15.27,1.0,71.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,L,7,16.47,17.73,1.26,68.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,R,8,18.87,19.93,1.06,81.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,L,9,21.2,22.4,1.2,69.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,R,10,23.4,24.67,1.27,72.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,L,11,25.87,27.07,1.2,61.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_front,front,R,12,28.27,29.47,1.2,78.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_good_front,front,L,0,0.0,1.13,1.13,81.8,good,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_009,subject_009_good_front,front,R,1,0.07,1.2,1.13,85.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_good_front,front,L,2,2.4,3.33,0.93,69.0,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_good_front,front,R,3,2.4,3.33,0.93,80.2,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_good_front,front,L,4,4.67,5.67,1.0,60.2,good,0,0,0,0,0,1,0,0,body_sway
+subject_009,subject_009_good_front,front,R,5,4.67,5.67,1.0,39.6,good,0,0,0,0,0,1,0,0,body_sway
+subject_009,subject_009_good_front,front,L,6,6.93,7.93,1.0,93.9,good,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_009,subject_009_good_front,front,R,7,6.93,8.0,1.07,97.0,good,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_009,subject_009_good_front,front,L,8,9.6,10.6,1.0,90.3,good,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_009,subject_009_good_front,front,R,9,9.6,10.67,1.07,86.4,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_good_front,front,L,10,12.13,13.2,1.07,84.5,good,0,0,0,0,0,1,0,0,body_sway
+subject_009,subject_009_good_front,front,R,11,12.13,13.2,1.07,84.3,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_good_front,front,R,12,14.87,16.0,1.13,92.1,good,1,0,0,1,0,0,1,0,"half_rep, dropped_fast, shrug"
+subject_009,subject_009_good_front,front,L,13,14.93,15.87,0.94,107.5,good,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_009,subject_009_good_front,front,R,14,17.33,18.6,1.27,96.0,good,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_009,subject_009_good_front,front,L,15,17.4,18.4,1.0,88.7,good,0,0,0,0,0,0,1,0,shrug
+subject_009,subject_009_good_front,front,R,16,19.93,21.2,1.27,75.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_good_front,front,L,17,20.07,21.13,1.06,81.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_good_front,front,R,18,22.8,24.0,1.2,88.6,good,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_good_front,front,L,19,25.73,26.73,1.0,73.0,good,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_good_front,front,R,20,25.73,26.8,1.07,76.2,good,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_good_front,front,L,21,28.67,29.6,0.93,98.7,good,1,0,0,0,0,0,0,0,half_rep
+subject_009,subject_009_good_front,front,R,22,28.67,29.73,1.06,87.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_front,front,R,0,0.33,1.73,1.4,75.9,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,1,2.73,4.07,1.34,71.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,R,2,4.8,6.13,1.33,76.9,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,3,6.87,8.07,1.2,59.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_front,front,R,4,8.93,10.27,1.34,75.4,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,5,11.0,12.33,1.33,61.8,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,R,6,13.07,14.4,1.33,74.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,7,15.13,16.47,1.34,65.8,good,0,0,0,0,0,1,0,0,body_sway
+subject_010,subject_010_good_front,front,R,8,17.2,18.47,1.27,72.7,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,9,19.27,20.53,1.26,64.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_front,front,R,10,21.13,22.47,1.34,70.3,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,11,23.13,24.4,1.27,62.5,good,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_010,subject_010_good_front,front,R,12,25.13,26.33,1.2,67.4,good,0,0,0,0,0,0,0,1,leg_drive
+subject_010,subject_010_good_front,front,L,13,27.13,28.27,1.14,67.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,R,0,0.6,1.93,1.33,86.4,good,0,0,0,0,0,0,1,0,shrug
+subject_011,subject_011_good_front,front,L,1,2.27,3.6,1.33,45.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,R,2,4.07,5.27,1.2,88.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,L,3,5.73,7.13,1.4,47.4,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_011,subject_011_good_front,front,R,4,7.6,8.93,1.33,79.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,L,5,9.47,10.73,1.26,87.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,R,6,11.2,12.53,1.33,61.6,good,0,0,0,0,1,0,0,0,arm_swing
+subject_011,subject_011_good_front,front,L,7,13.0,14.4,1.4,80.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,R,8,14.87,16.13,1.26,68.5,good,0,0,0,0,0,0,1,0,shrug
+subject_011,subject_011_good_front,front,L,9,16.67,17.93,1.26,77.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,L,10,20.33,21.53,1.2,72.9,good,0,0,0,0,0,0,0,1,leg_drive
+subject_011,subject_011_good_front,front,R,11,22.0,23.2,1.2,81.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,L,12,23.8,25.07,1.27,61.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,R,13,26.0,27.0,1.0,79.1,good,0,0,0,0,1,0,0,0,arm_swing
+subject_011,subject_011_good_front,front,L,14,27.47,28.67,1.2,68.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_front,front,R,15,29.2,30.53,1.33,49.3,good,0,0,0,0,1,0,0,0,arm_swing
+subject_012,subject_012_good_front,front,R,0,0.07,1.13,1.06,76.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,L,1,2.53,4.07,1.54,87.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,R,2,5.33,6.73,1.4,86.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,L,3,8.13,9.73,1.6,92.0,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_012,subject_012_good_front,front,R,4,11.07,12.47,1.4,79.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,L,5,13.73,15.13,1.4,77.3,good,0,0,0,0,0,0,0,1,leg_drive
+subject_012,subject_012_good_front,front,R,6,16.4,17.67,1.27,80.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,L,7,19.27,20.93,1.66,82.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,R,8,22.2,23.47,1.27,79.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_front,front,L,9,25.0,26.6,1.6,82.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_012,subject_012_good_front,front,R,10,27.93,29.07,1.14,78.9,good,0,0,0,0,0,0,1,0,shrug
+subject_013,subject_013_good_front,front,R,0,0.4,1.27,0.87,39.7,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_013,subject_013_good_front,front,L,1,0.47,1.33,0.86,15.4,good,0,0,0,0,0,0,0,1,leg_drive
+subject_013,subject_013_good_front,front,R,2,1.4,2.13,0.73,84.7,good,0,1,0,1,0,1,1,1,"too_fast, dropped_fast, body_sway, shrug, leg_drive"
+subject_013,subject_013_good_front,front,L,3,1.6,2.27,0.67,41.6,good,0,1,0,0,0,1,1,1,"too_fast, body_sway, shrug, leg_drive"
+subject_013,subject_013_good_front,front,R,4,2.33,3.2,0.87,84.8,good,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_013,subject_013_good_front,front,L,5,4.27,5.93,1.66,46.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_front,front,R,6,6.8,7.47,0.67,70.4,good,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_013,subject_013_good_front,front,L,7,8.8,9.73,0.93,79.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_front,front,L,8,10.93,11.6,0.67,78.9,good,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_013,subject_013_good_front,front,L,9,12.27,14.33,2.06,75.5,good,0,0,0,1,1,0,1,0,"dropped_fast, arm_swing, shrug"
+subject_013,subject_013_good_front,front,R,10,15.2,15.93,0.73,71.1,good,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_013,subject_013_good_front,front,L,11,17.13,18.4,1.27,77.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_front,front,R,12,19.33,20.07,0.74,27.4,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_013,subject_013_good_front,front,L,13,21.2,22.6,1.4,72.6,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_013,subject_013_good_front,front,R,14,23.73,24.33,0.6,79.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_013,subject_013_good_front,front,L,15,25.47,27.07,1.6,63.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_front,front,R,16,27.87,28.73,0.86,77.7,good,0,0,0,0,0,0,0,1,leg_drive
+subject_014,subject_014_good_front,front,R,0,0.67,1.8,1.13,58.4,good,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_014,subject_014_good_front,front,L,1,2.53,3.67,1.14,61.3,good,0,0,0,0,0,0,0,1,leg_drive
+subject_014,subject_014_good_front,front,R,2,4.27,5.33,1.06,16.9,good,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_014,subject_014_good_front,front,L,3,6.07,7.13,1.06,23.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_014,subject_014_good_front,front,R,4,7.93,8.8,0.87,42.0,good,0,0,0,0,1,0,0,0,arm_swing
+subject_014,subject_014_good_front,front,L,5,9.47,10.4,0.93,22.3,good,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_014,subject_014_good_front,front,R,6,11.27,12.2,0.93,76.6,good,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_014,subject_014_good_front,front,L,7,12.87,13.73,0.86,83.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_014,subject_014_good_front,front,R,8,14.47,15.4,0.93,56.4,good,0,0,0,0,1,0,0,0,arm_swing
+subject_014,subject_014_good_front,front,L,9,16.2,17.0,0.8,62.8,good,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_good_front,front,R,10,17.87,18.8,0.93,93.9,good,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_good_front,front,L,11,19.67,20.27,0.6,53.0,good,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_014,subject_014_good_front,front,R,12,21.4,22.33,0.93,86.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_front,front,L,13,23.2,24.0,0.8,76.7,good,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_014,subject_014_good_front,front,R,14,24.93,25.67,0.74,70.5,good,0,1,0,1,1,0,0,0,"too_fast, dropped_fast, arm_swing"
+subject_014,subject_014_good_front,front,L,15,26.47,27.4,0.93,61.9,good,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_014,subject_014_good_front,front,R,16,28.13,29.0,0.87,85.2,good,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_014,subject_014_good_front,front,L,17,29.53,30.53,1.0,52.5,good,0,0,0,0,0,1,0,0,body_sway
+subject_015,subject_015_good_front,front,R,0,0.87,2.2,1.33,86.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_front,front,L,1,3.33,5.0,1.67,48.1,good,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_015,subject_015_good_front,front,R,2,6.2,6.8,0.6,77.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_good_front,front,R,3,6.93,7.73,0.8,66.9,good,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_015,subject_015_good_front,front,L,4,8.6,9.93,1.33,53.3,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_015,subject_015_good_front,front,L,5,9.93,10.73,0.8,82.2,good,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_015,subject_015_good_front,front,R,6,11.33,12.87,1.54,76.2,good,0,0,0,0,0,0,0,1,leg_drive
+subject_015,subject_015_good_front,front,L,7,14.2,15.93,1.73,51.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_015,subject_015_good_front,front,R,8,17.2,18.33,1.13,63.4,good,0,0,0,0,0,0,0,1,leg_drive
+subject_015,subject_015_good_front,front,L,9,19.53,21.4,1.87,49.5,good,0,0,0,0,0,0,0,1,leg_drive
+subject_015,subject_015_good_front,front,R,10,22.6,23.6,1.0,77.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_front,front,L,11,23.73,28.93,5.2,16.1,good,0,0,1,0,1,1,0,1,"too_slow, arm_swing, body_sway, leg_drive"
+subject_015,subject_015_good_front,front,R,12,23.8,24.67,0.87,73.0,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_015,subject_015_good_front,front,R,13,24.73,26.33,1.6,42.3,good,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_015,subject_015_good_front,front,R,14,26.6,29.13,2.53,9.9,good,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_015,subject_015_good_front,front,L,15,30.0,31.6,1.6,44.7,good,0,0,0,0,0,0,1,0,shrug
+subject_016,subject_016_good_front,front,R,0,0.0,0.87,0.87,44.2,good,0,0,0,0,0,0,0,1,leg_drive
+subject_016,subject_016_good_front,front,L,1,1.53,2.47,0.94,75.4,good,0,0,0,0,0,0,0,1,leg_drive
+subject_016,subject_016_good_front,front,R,2,3.4,4.4,1.0,19.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,3,5.13,6.13,1.0,78.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_016,subject_016_good_front,front,R,4,6.93,8.0,1.07,79.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,5,8.73,9.67,0.94,75.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,R,6,10.6,11.6,1.0,79.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,7,12.47,13.67,1.2,72.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,R,8,14.6,15.6,1.0,77.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,9,16.33,17.47,1.14,73.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,R,10,18.27,19.2,0.93,84.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,11,20.07,21.13,1.06,74.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,R,12,22.07,23.13,1.06,79.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,13,24.0,24.53,0.53,51.3,good,0,1,0,0,1,1,0,1,"too_fast, arm_swing, body_sway, leg_drive"
+subject_016,subject_016_good_front,front,R,14,24.0,24.6,0.6,61.3,good,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_016,subject_016_good_front,front,R,15,26.07,27.0,0.93,81.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_front,front,L,16,27.93,29.07,1.14,75.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,0,0.2,0.93,0.73,88.3,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_front,front,L,1,1.6,2.4,0.8,80.8,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_front,front,R,2,3.07,3.87,0.8,87.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_front,front,L,3,4.6,5.4,0.8,75.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_front,front,R,4,6.07,6.93,0.86,78.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,L,5,7.6,8.67,1.07,75.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,6,9.27,10.13,0.86,84.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,L,7,10.8,11.87,1.07,70.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,8,12.47,13.27,0.8,90.7,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_good_front,front,L,9,13.93,14.93,1.0,65.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,10,15.6,16.6,1.0,84.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,L,11,17.2,18.27,1.07,75.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,12,18.93,20.0,1.07,85.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,L,13,20.67,21.67,1.0,75.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,14,22.4,23.4,1.0,69.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,L,15,24.13,25.2,1.07,73.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,16,25.93,26.87,0.94,84.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,L,17,27.6,28.6,1.0,78.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_front,front,R,18,29.27,30.27,1.0,83.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,0,0.4,1.2,0.8,80.7,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_018,subject_018_good_front,front,L,1,1.93,2.8,0.87,73.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,2,3.6,4.4,0.8,77.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_018,subject_018_good_front,front,L,3,5.2,6.07,0.87,82.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,4,6.93,7.73,0.8,79.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_018,subject_018_good_front,front,L,5,8.73,9.73,1.0,83.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,6,10.6,11.4,0.8,85.3,good,0,1,0,0,0,0,0,0,too_fast
+subject_018,subject_018_good_front,front,L,7,12.33,13.27,0.94,68.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,8,14.13,15.0,0.87,81.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,L,9,16.07,17.0,0.93,81.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,10,17.87,18.73,0.86,82.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,L,11,19.8,20.73,0.93,74.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,12,21.67,22.6,0.93,79.1,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_018,subject_018_good_front,front,L,13,23.53,24.53,1.0,81.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,14,25.47,26.4,0.93,76.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,L,15,27.4,28.33,0.93,79.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_front,front,R,16,29.33,30.13,0.8,90.3,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_good_front,front,R,0,0.0,0.73,0.73,67.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_019,subject_019_good_front,front,R,1,3.47,4.2,0.73,77.8,good,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_019,subject_019_good_front,front,R,2,5.07,5.93,0.86,86.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_front,front,R,3,6.67,7.4,0.73,77.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_019,subject_019_good_front,front,R,4,8.4,9.2,0.8,70.1,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_019,subject_019_good_front,front,R,5,10.07,10.87,0.8,76.9,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_019,subject_019_good_front,front,R,6,13.47,14.13,0.66,90.5,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_good_front,front,R,7,16.67,17.47,0.8,78.5,good,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_019,subject_019_good_front,front,R,8,18.4,19.2,0.8,92.1,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_good_front,front,R,9,20.0,20.73,0.73,64.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_019,subject_019_good_front,front,R,10,21.93,22.6,0.67,4.1,good,0,1,0,0,0,0,0,0,too_fast
+subject_019,subject_019_good_front,front,R,11,23.67,24.53,0.86,75.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_front,front,R,12,25.4,26.27,0.87,70.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_front,front,R,13,27.13,28.2,1.07,78.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_front,front,L,0,1.73,2.53,0.8,84.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_front,front,R,1,3.13,3.87,0.74,105.6,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_good_front,front,L,2,4.67,5.53,0.86,81.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_front,front,R,3,6.13,6.93,0.8,85.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_front,front,L,4,7.53,8.33,0.8,81.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_front,front,R,5,8.87,9.67,0.8,83.9,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_020,subject_020_good_front,front,L,6,10.33,11.2,0.87,79.0,good,0,0,0,0,0,0,1,0,shrug
+subject_020,subject_020_good_front,front,R,7,11.8,12.67,0.87,53.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_front,front,L,8,13.27,14.07,0.8,90.1,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_good_front,front,R,9,14.6,15.4,0.8,91.7,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_good_front,front,L,10,16.07,16.93,0.86,79.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_front,front,R,11,17.6,18.47,0.87,101.7,good,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_good_front,front,L,12,19.13,19.93,0.8,78.2,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_front,front,R,13,20.6,21.4,0.8,96.1,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_good_front,front,L,14,22.0,22.87,0.87,75.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_front,front,R,15,23.47,24.2,0.73,63.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_front,front,L,16,25.0,25.73,0.73,82.8,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_020,subject_020_good_front,front,R,17,26.47,27.27,0.8,88.2,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_020,subject_020_good_front,front,L,18,27.87,28.73,0.86,76.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,R,0,0.53,1.67,1.14,83.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,L,1,2.93,4.0,1.07,49.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,R,2,5.33,6.47,1.14,80.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,L,3,7.73,8.93,1.2,57.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,R,4,10.07,11.2,1.13,88.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,L,5,12.67,13.93,1.26,67.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,R,6,15.2,16.27,1.07,85.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_front,front,L,7,17.4,18.67,1.27,62.9,good,0,0,0,0,0,0,1,0,shrug
+subject_021,subject_021_good_front,front,R,8,19.87,20.73,0.86,85.8,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_021,subject_021_good_front,front,L,9,22.0,23.13,1.13,75.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_021,subject_021_good_front,front,R,10,24.33,25.33,1.0,85.2,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_021,subject_021_good_front,front,L,11,26.67,27.8,1.13,70.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_front,front,R,0,0.53,1.73,1.2,71.0,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_022,subject_022_good_front,front,L,1,2.73,3.8,1.07,68.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_front,front,R,2,4.87,5.93,1.06,72.6,good,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_022,subject_022_good_front,front,L,3,6.93,8.0,1.07,63.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_front,front,R,4,8.93,10.0,1.07,74.2,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_front,front,L,5,11.07,12.13,1.06,66.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_front,front,R,6,13.27,14.27,1.0,69.6,good,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_022,subject_022_good_front,front,L,7,15.33,16.33,1.0,67.9,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_front,front,R,8,17.53,18.47,0.94,67.8,good,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_022,subject_022_good_front,front,L,9,19.47,20.6,1.13,67.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_front,front,R,10,21.67,22.67,1.0,74.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_022,subject_022_good_front,front,L,11,23.93,24.73,0.8,67.5,good,0,1,0,0,1,1,1,1,"too_fast, arm_swing, body_sway, shrug, leg_drive"
+subject_022,subject_022_good_front,front,R,12,25.87,27.0,1.13,77.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_front,front,R,0,0.0,1.4,1.4,84.6,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_023,subject_023_good_front,front,L,1,3.13,4.2,1.07,70.9,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_023,subject_023_good_front,front,R,2,6.2,7.4,1.2,83.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_front,front,L,3,9.27,10.27,1.0,70.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_front,front,R,4,11.93,13.2,1.27,77.3,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_023,subject_023_good_front,front,L,5,15.47,16.33,0.86,71.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_front,front,R,6,18.33,19.73,1.4,80.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_front,front,L,7,21.8,22.8,1.0,69.5,good,0,0,0,0,1,0,0,0,arm_swing
+subject_023,subject_023_good_front,front,R,8,24.73,25.93,1.2,76.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_023,subject_023_good_front,front,L,9,28.07,29.07,1.0,69.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_front,front,R,10,31.2,32.53,1.33,75.2,good,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_023,subject_023_good_front,front,L,11,34.4,35.6,1.2,63.9,good,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_024,subject_024_good_front,front,R,0,0.47,1.53,1.06,76.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,L,1,2.33,3.47,1.14,75.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,R,2,4.27,5.27,1.0,80.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,L,3,6.13,7.07,0.94,75.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,R,4,7.8,9.0,1.2,80.8,good,0,0,0,0,0,1,0,0,body_sway
+subject_024,subject_024_good_front,front,L,5,9.53,10.6,1.07,67.5,good,0,0,0,0,0,1,0,0,body_sway
+subject_024,subject_024_good_front,front,R,6,11.13,12.2,1.07,80.0,good,0,0,0,0,0,1,0,0,body_sway
+subject_024,subject_024_good_front,front,L,7,12.93,14.0,1.07,69.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,R,8,14.67,15.73,1.06,79.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,L,9,16.47,17.53,1.06,70.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,R,10,18.33,19.4,1.07,76.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,L,11,20.13,21.2,1.07,66.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,R,12,22.13,23.27,1.14,79.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,L,13,24.13,25.13,1.0,68.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,R,14,25.93,27.07,1.14,81.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_front,front,L,15,27.8,28.87,1.07,68.3,good,0,0,0,0,1,0,0,0,arm_swing
+subject_024,subject_024_good_front,front,R,16,29.53,30.47,0.94,78.1,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_024,subject_024_good_front,front,L,17,31.33,32.33,1.0,81.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_024,subject_024_good_front,front,R,18,33.13,34.07,0.94,81.2,good,0,0,0,0,0,1,0,0,body_sway
+subject_024,subject_024_good_front,front,L,19,34.87,35.87,1.0,74.0,good,0,0,0,0,0,1,0,0,body_sway
+subject_026,subject_026_good_front,front,R,0,0.33,1.13,0.8,77.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_026,subject_026_good_front,front,L,1,2.47,3.4,0.93,72.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_026,subject_026_good_front,front,R,2,4.73,6.0,1.27,77.9,good,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_026,subject_026_good_front,front,L,3,7.07,8.07,1.0,65.2,good,0,0,0,0,0,1,0,0,body_sway
+subject_026,subject_026_good_front,front,R,4,9.33,10.6,1.27,82.8,good,0,0,0,0,0,1,0,0,body_sway
+subject_026,subject_026_good_front,front,L,5,11.73,12.87,1.14,75.6,good,0,0,0,0,0,1,0,0,body_sway
+subject_026,subject_026_good_front,front,R,6,14.2,15.13,0.93,61.9,good,0,0,0,0,0,0,1,0,shrug
+subject_026,subject_026_good_front,front,L,7,16.47,17.87,1.4,71.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_front,front,R,8,18.93,20.2,1.27,79.8,good,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_026,subject_026_good_front,front,L,9,21.47,22.8,1.33,67.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_front,front,R,10,24.27,25.27,1.0,78.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_front,front,L,11,26.73,28.2,1.47,72.5,good,0,0,0,0,0,0,0,1,leg_drive
+subject_001,subject_001_bad_diag,diagonal,L,0,1.13,2.0,0.87,50.8,bad,0,0,0,1,1,1,0,1,"dropped_fast, arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,1,2.0,3.0,1.0,100.9,bad,1,0,0,0,0,1,1,1,"half_rep, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,2,2.53,4.0,1.47,82.7,bad,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,3,4.87,6.73,1.86,16.3,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,4,6.87,8.87,2.0,43.6,bad,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,5,6.87,7.93,1.06,77.8,bad,0,0,0,1,1,1,1,1,"dropped_fast, arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,6,7.93,12.53,4.6,29.5,bad,0,0,1,0,0,1,1,1,"too_slow, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,7,9.73,12.8,3.07,15.5,bad,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,8,13.93,14.8,0.87,57.9,bad,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,9,15.27,16.73,1.46,39.7,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,10,15.27,16.67,1.4,97.4,bad,1,0,0,0,1,1,0,1,"half_rep, arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,11,16.93,18.6,1.67,43.8,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,12,17.27,18.2,0.93,61.9,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,13,19.6,20.87,1.27,90.4,bad,1,0,0,1,1,1,1,0,"half_rep, dropped_fast, arm_swing, body_sway, shrug"
+subject_001,subject_001_bad_diag,diagonal,R,14,19.73,21.53,1.8,75.5,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,15,21.6,22.13,0.53,65.9,bad,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,16,21.6,22.33,0.73,45.5,bad,0,1,0,0,1,1,1,1,"too_fast, arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,17,22.4,23.6,1.2,67.3,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,18,22.53,25.33,2.8,58.6,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,19,24.07,25.73,1.66,77.7,bad,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,20,25.93,27.67,1.74,74.8,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,L,21,27.93,29.93,2.0,46.3,bad,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_bad_diag,diagonal,R,22,27.93,29.33,1.4,53.5,bad,0,0,0,1,1,1,1,1,"dropped_fast, arm_swing, body_sway, shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,R,0,5.47,6.4,0.93,96.1,bad,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_bad_diag,diagonal,L,1,7.73,8.53,0.8,81.8,bad,0,1,0,0,0,0,1,1,"too_fast, shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,R,2,9.87,10.93,1.06,98.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_bad_diag,diagonal,L,3,12.33,12.93,0.6,99.5,bad,1,1,0,0,0,0,1,1,"half_rep, too_fast, shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,R,4,14.27,15.4,1.13,108.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_bad_diag,diagonal,R,5,16.67,17.73,1.06,84.2,bad,0,0,0,1,0,0,1,1,"dropped_fast, shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,L,6,16.73,17.67,0.94,51.8,bad,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,R,7,19.0,20.4,1.4,92.1,bad,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_bad_diag,diagonal,R,8,21.47,22.67,1.2,76.8,bad,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,L,9,21.67,22.6,0.93,92.6,bad,1,0,0,0,0,0,0,1,"half_rep, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,R,10,24.0,25.2,1.2,100.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_bad_diag,diagonal,R,11,26.27,27.53,1.26,68.9,bad,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,L,12,26.47,27.33,0.86,75.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_bad_diag,diagonal,R,13,30.67,32.33,1.66,76.3,bad,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_002,subject_002_bad_diag,diagonal,L,14,30.93,32.07,1.14,57.3,bad,0,0,0,0,0,0,1,0,shrug
+subject_003,subject_003_bad_diag,diagonal,L,0,1.07,2.4,1.33,57.0,bad,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_003,subject_003_bad_diag,diagonal,R,1,1.07,1.67,0.6,55.3,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_003,subject_003_bad_diag,diagonal,R,2,1.8,2.67,0.87,59.4,bad,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_003,subject_003_bad_diag,diagonal,R,3,2.8,4.53,1.73,63.3,bad,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_003,subject_003_bad_diag,diagonal,L,4,5.07,6.33,1.26,65.4,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,R,5,5.07,6.4,1.33,64.9,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,R,6,6.8,8.47,1.67,52.5,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_003,subject_003_bad_diag,diagonal,R,7,8.93,10.27,1.34,42.9,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,L,8,9.07,10.27,1.2,63.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_bad_diag,diagonal,R,9,10.67,12.33,1.66,68.5,bad,0,0,0,0,0,1,0,0,body_sway
+subject_003,subject_003_bad_diag,diagonal,R,10,12.73,14.27,1.54,67.9,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,L,11,13.0,14.2,1.2,68.0,bad,0,0,0,0,0,1,0,0,body_sway
+subject_003,subject_003_bad_diag,diagonal,R,12,14.67,16.13,1.46,65.6,bad,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_003,subject_003_bad_diag,diagonal,R,13,16.4,17.93,1.53,56.0,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,L,14,16.73,17.93,1.2,63.8,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,R,15,18.33,19.93,1.6,56.4,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_003,subject_003_bad_diag,diagonal,R,16,20.27,21.53,1.26,98.2,bad,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,L,17,20.33,21.53,1.2,68.8,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,R,18,21.93,22.53,0.6,61.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_003,subject_003_bad_diag,diagonal,R,19,23.6,24.4,0.8,56.0,bad,0,1,0,0,0,1,1,0,"too_fast, body_sway, shrug"
+subject_003,subject_003_bad_diag,diagonal,L,20,23.73,25.0,1.27,60.6,bad,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_003,subject_003_bad_diag,diagonal,R,21,24.47,25.0,0.53,83.9,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_003,subject_003_bad_diag,diagonal,R,22,25.67,27.0,1.33,33.2,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_003,subject_003_bad_diag,diagonal,L,23,27.33,28.53,1.2,69.4,bad,0,0,0,0,0,1,0,0,body_sway
+subject_003,subject_003_bad_diag,diagonal,R,24,29.13,29.8,0.67,61.1,bad,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_003,subject_003_bad_diag,diagonal,R,25,29.8,30.53,0.73,74.3,bad,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_004,subject_004_bad_diag,diagonal,R,0,0.0,2.13,2.13,74.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,L,1,2.87,5.07,2.2,69.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,R,2,5.8,8.4,2.6,65.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,R,3,9.8,11.0,1.2,89.2,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_004,subject_004_bad_diag,diagonal,L,4,9.93,12.8,2.87,62.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,R,5,11.8,12.6,0.8,70.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_004,subject_004_bad_diag,diagonal,R,6,13.6,16.13,2.53,45.5,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_004,subject_004_bad_diag,diagonal,L,7,17.07,19.8,2.73,54.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,R,8,17.2,18.27,1.07,85.9,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_004,subject_004_bad_diag,diagonal,R,9,18.8,19.67,0.87,83.9,bad,0,0,0,0,0,1,0,0,body_sway
+subject_004,subject_004_bad_diag,diagonal,R,10,21.2,23.47,2.27,54.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,R,11,24.27,25.4,1.13,73.7,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_004,subject_004_bad_diag,diagonal,L,12,24.4,26.93,2.53,46.0,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_004,subject_004_bad_diag,diagonal,R,13,26.27,26.87,0.6,77.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_004,subject_004_bad_diag,diagonal,R,14,28.13,30.2,2.07,30.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_bad_diag,diagonal,L,15,31.47,33.87,2.4,54.3,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_004,subject_004_bad_diag,diagonal,R,16,31.6,32.47,0.87,89.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_diag,diagonal,L,0,3.0,4.2,1.2,82.2,bad,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_bad_diag,diagonal,R,1,3.0,4.13,1.13,60.1,bad,0,0,0,1,1,0,1,0,"dropped_fast, arm_swing, shrug"
+subject_005,subject_005_bad_diag,diagonal,R,2,5.33,6.8,1.47,73.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_diag,diagonal,L,3,7.87,9.2,1.33,81.3,bad,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_bad_diag,diagonal,R,4,7.93,9.0,1.07,30.2,bad,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_bad_diag,diagonal,R,5,10.4,11.73,1.33,82.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_diag,diagonal,L,6,13.07,14.4,1.33,72.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_diag,diagonal,R,7,13.13,14.27,1.14,52.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_diag,diagonal,R,8,15.67,17.0,1.33,93.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_005,subject_005_bad_diag,diagonal,L,9,17.93,19.33,1.4,70.0,bad,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_bad_diag,diagonal,R,10,18.27,19.4,1.13,39.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_bad_diag,diagonal,R,11,20.47,21.73,1.26,91.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_005,subject_005_bad_diag,diagonal,L,12,23.13,24.53,1.4,55.5,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_005,subject_005_bad_diag,diagonal,R,13,23.13,24.4,1.27,75.0,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_005,subject_005_bad_diag,diagonal,R,14,25.73,27.0,1.27,91.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_005,subject_005_bad_diag,diagonal,R,15,28.33,29.67,1.34,25.0,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_005,subject_005_bad_diag,diagonal,L,16,28.4,29.73,1.33,63.0,bad,0,0,0,0,0,0,1,0,shrug
+subject_006,subject_006_bad_diag,diagonal,R,0,0.0,1.33,1.33,78.4,bad,0,0,0,0,0,1,0,0,body_sway
+subject_006,subject_006_bad_diag,diagonal,L,1,2.07,3.33,1.26,81.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,R,2,3.93,5.13,1.2,69.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,L,3,6.0,7.07,1.07,68.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,R,4,7.73,9.0,1.27,88.9,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_bad_diag,diagonal,L,5,9.73,10.87,1.14,67.9,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_bad_diag,diagonal,L,6,13.53,14.6,1.07,75.8,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_bad_diag,diagonal,R,7,15.27,16.47,1.2,69.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,L,8,17.27,18.4,1.13,64.2,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_bad_diag,diagonal,R,9,19.0,20.4,1.4,48.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,L,10,21.2,22.27,1.07,59.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,R,11,22.87,24.13,1.26,62.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,L,12,25.07,26.27,1.2,45.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_bad_diag,diagonal,R,13,26.87,27.47,0.6,90.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_006,subject_006_bad_diag,diagonal,R,14,27.47,28.07,0.6,98.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_006,subject_006_bad_diag,diagonal,L,15,28.8,29.93,1.13,59.2,bad,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_006,subject_006_bad_diag,diagonal,R,16,30.6,31.4,0.8,86.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,0,0.4,1.0,0.6,95.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,R,1,0.4,1.0,0.6,93.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,L,2,1.67,2.33,0.66,72.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,3,1.67,2.33,0.66,78.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,4,2.87,3.6,0.73,56.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,5,2.93,3.6,0.67,40.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,6,4.27,5.0,0.73,53.8,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_007,subject_007_bad_diag,diagonal,R,7,4.4,5.0,0.6,58.5,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_007,subject_007_bad_diag,diagonal,L,8,5.6,6.33,0.73,78.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,9,5.6,6.4,0.8,68.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,10,6.93,7.6,0.67,80.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,11,8.2,8.87,0.67,75.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,12,9.6,10.27,0.67,78.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,13,11.0,11.73,0.73,91.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,R,14,11.0,11.53,0.53,104.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,L,15,12.4,13.13,0.73,73.5,bad,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_007,subject_007_bad_diag,diagonal,R,16,12.4,13.07,0.67,99.6,bad,1,1,0,0,0,0,1,0,"half_rep, too_fast, shrug"
+subject_007,subject_007_bad_diag,diagonal,L,17,13.73,14.4,0.67,83.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,18,15.0,15.8,0.8,54.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,19,15.13,15.73,0.6,65.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,20,16.4,17.13,0.73,51.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,21,16.53,17.13,0.6,89.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,22,17.87,18.6,0.73,72.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,23,19.2,20.0,0.8,65.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,L,24,20.67,21.47,0.8,79.1,bad,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_007,subject_007_bad_diag,diagonal,R,25,20.67,21.4,0.73,107.5,bad,1,1,0,0,0,0,1,0,"half_rep, too_fast, shrug"
+subject_007,subject_007_bad_diag,diagonal,L,26,22.07,22.8,0.73,74.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,27,22.07,22.8,0.73,101.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,L,28,23.47,24.2,0.73,85.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_bad_diag,diagonal,R,29,23.47,24.2,0.73,101.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,L,30,24.93,25.6,0.67,91.0,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,R,31,24.93,25.47,0.54,91.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_007,subject_007_bad_diag,diagonal,R,32,26.13,27.07,0.94,45.6,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_007,subject_007_bad_diag,diagonal,L,33,26.2,26.8,0.6,18.5,bad,0,1,0,0,1,1,0,0,"too_fast, arm_swing, body_sway"
+subject_007,subject_007_bad_diag,diagonal,R,34,27.6,28.47,0.87,90.1,bad,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_007,subject_007_bad_diag,diagonal,L,35,27.67,28.4,0.73,46.3,bad,0,1,0,0,0,1,1,0,"too_fast, body_sway, shrug"
+subject_007,subject_007_bad_diag,diagonal,R,36,29.07,29.8,0.73,31.4,bad,0,1,0,0,1,1,0,0,"too_fast, arm_swing, body_sway"
+subject_007,subject_007_bad_diag,diagonal,L,37,29.13,29.87,0.74,31.7,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_007,subject_007_bad_diag,diagonal,R,38,30.47,31.27,0.8,62.9,bad,0,1,0,0,1,1,1,0,"too_fast, arm_swing, body_sway, shrug"
+subject_007,subject_007_bad_diag,diagonal,L,39,30.6,31.33,0.73,49.6,bad,0,1,0,0,1,1,1,0,"too_fast, arm_swing, body_sway, shrug"
+subject_008,subject_008_bad_diag,diagonal,R,0,0.2,1.0,0.8,85.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_diag,diagonal,L,1,1.53,2.13,0.6,98.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,R,2,2.67,3.47,0.8,89.3,bad,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_008,subject_008_bad_diag,diagonal,L,3,4.0,4.6,0.6,102.8,bad,1,1,0,0,0,0,1,0,"half_rep, too_fast, shrug"
+subject_008,subject_008_bad_diag,diagonal,R,4,5.0,5.8,0.8,83.7,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_diag,diagonal,L,5,6.33,6.93,0.6,101.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,R,6,7.4,8.27,0.87,83.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_bad_diag,diagonal,L,7,8.8,9.33,0.53,96.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,R,8,9.87,10.67,0.8,86.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_diag,diagonal,R,9,12.27,13.13,0.86,83.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_bad_diag,diagonal,R,10,14.73,15.53,0.8,86.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_008,subject_008_bad_diag,diagonal,L,11,16.13,16.67,0.54,99.6,bad,1,1,0,0,0,0,0,1,"half_rep, too_fast, leg_drive"
+subject_008,subject_008_bad_diag,diagonal,R,12,17.2,18.07,0.87,92.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_008,subject_008_bad_diag,diagonal,L,13,18.67,19.2,0.53,104.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,R,14,19.73,20.6,0.87,71.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_bad_diag,diagonal,R,15,22.13,22.93,0.8,97.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,R,16,24.53,25.4,0.87,89.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_bad_diag,diagonal,R,17,27.13,27.87,0.74,108.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,L,18,28.47,29.0,0.53,108.2,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_008,subject_008_bad_diag,diagonal,R,19,29.47,30.27,0.8,102.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_009,subject_009_bad_diag,diagonal,R,0,0.4,1.8,1.4,75.5,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_diag,diagonal,L,1,0.67,1.67,1.0,71.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_diag,diagonal,R,2,2.0,3.6,1.6,83.9,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_diag,diagonal,L,3,2.27,3.4,1.13,80.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_diag,diagonal,R,4,3.67,5.53,1.86,88.6,bad,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_009,subject_009_bad_diag,diagonal,L,5,3.93,5.13,1.2,85.7,bad,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_009,subject_009_bad_diag,diagonal,R,6,5.6,7.2,1.6,67.6,bad,0,0,0,0,1,0,1,1,"arm_swing, shrug, leg_drive"
+subject_009,subject_009_bad_diag,diagonal,L,7,5.73,6.93,1.2,60.6,bad,0,0,0,1,0,0,0,1,"dropped_fast, leg_drive"
+subject_009,subject_009_bad_diag,diagonal,R,8,7.4,8.8,1.4,85.2,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,L,9,7.53,8.6,1.07,82.5,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,R,10,8.93,10.07,1.14,92.5,bad,1,0,0,1,1,1,0,0,"half_rep, dropped_fast, arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,L,11,9.13,11.8,2.67,68.5,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,R,12,11.0,12.2,1.2,38.1,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,L,13,12.47,13.6,1.13,94.7,bad,1,0,0,1,0,1,0,0,"half_rep, dropped_fast, body_sway"
+subject_009,subject_009_bad_diag,diagonal,R,14,14.07,17.2,3.13,82.4,bad,0,0,0,1,1,0,0,0,"dropped_fast, arm_swing"
+subject_009,subject_009_bad_diag,diagonal,L,15,14.33,15.4,1.07,72.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_diag,diagonal,L,16,16.0,17.0,1.0,72.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_bad_diag,diagonal,R,17,17.53,19.0,1.47,49.2,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_009,subject_009_bad_diag,diagonal,L,18,17.67,18.73,1.06,71.2,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_009,subject_009_bad_diag,diagonal,R,19,19.27,20.53,1.26,69.7,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,L,20,19.33,20.2,0.87,66.9,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,R,21,20.87,22.2,1.33,73.2,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_009,subject_009_bad_diag,diagonal,L,22,21.0,21.93,0.93,77.0,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_009,subject_009_bad_diag,diagonal,R,23,22.6,23.73,1.13,59.0,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,L,24,22.73,23.93,1.2,65.5,bad,0,0,0,0,0,1,0,0,body_sway
+subject_009,subject_009_bad_diag,diagonal,R,25,24.27,25.53,1.26,40.5,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,L,26,24.4,25.4,1.0,62.7,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,R,27,26.07,27.27,1.2,69.0,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,L,28,26.13,27.13,1.0,69.6,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,R,29,27.8,29.27,1.47,68.0,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,L,30,27.87,29.2,1.33,11.1,bad,0,0,0,1,1,1,1,0,"dropped_fast, arm_swing, body_sway, shrug"
+subject_009,subject_009_bad_diag,diagonal,R,31,29.47,30.73,1.26,59.1,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_bad_diag,diagonal,L,32,29.67,30.67,1.0,82.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,0,0.0,0.6,0.6,97.4,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_010,subject_010_bad_diag,diagonal,R,1,1.53,2.67,1.14,32.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,2,3.6,4.73,1.13,88.1,bad,0,0,0,0,0,1,0,0,body_sway
+subject_010,subject_010_bad_diag,diagonal,R,3,5.53,6.73,1.2,82.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,4,7.53,8.87,1.34,80.0,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_010,subject_010_bad_diag,diagonal,R,5,9.6,10.8,1.2,61.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,6,11.73,12.93,1.2,91.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_010,subject_010_bad_diag,diagonal,R,7,13.67,14.73,1.06,71.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,8,15.53,16.73,1.2,86.3,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_010,subject_010_bad_diag,diagonal,R,9,17.53,18.53,1.0,51.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,10,19.27,20.47,1.2,97.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_010,subject_010_bad_diag,diagonal,R,11,21.2,22.33,1.13,71.8,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_010,subject_010_bad_diag,diagonal,L,12,23.07,23.8,0.73,89.3,bad,0,1,0,0,0,1,1,0,"too_fast, body_sway, shrug"
+subject_010,subject_010_bad_diag,diagonal,L,13,23.8,24.33,0.53,94.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_010,subject_010_bad_diag,diagonal,R,14,25.07,26.07,1.0,74.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,15,26.8,28.13,1.33,89.4,bad,0,0,0,0,0,1,0,0,body_sway
+subject_010,subject_010_bad_diag,diagonal,R,16,28.8,29.93,1.13,49.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_bad_diag,diagonal,L,17,30.67,31.93,1.26,73.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_diag,diagonal,L,0,1.4,2.53,1.13,87.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_bad_diag,diagonal,L,1,4.33,5.53,1.2,92.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_011,subject_011_bad_diag,diagonal,L,2,7.33,8.6,1.27,78.9,bad,0,0,0,0,0,0,1,0,shrug
+subject_011,subject_011_bad_diag,diagonal,L,3,10.47,11.73,1.26,91.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_011,subject_011_bad_diag,diagonal,R,4,12.27,12.87,0.6,75.0,bad,0,1,0,0,0,0,0,0,too_fast
+subject_011,subject_011_bad_diag,diagonal,L,5,13.87,15.33,1.46,75.1,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_011,subject_011_bad_diag,diagonal,L,6,17.4,18.87,1.47,91.6,bad,1,0,0,0,0,1,0,0,"half_rep, body_sway"
+subject_011,subject_011_bad_diag,diagonal,L,7,21.2,22.8,1.6,91.5,bad,1,0,0,0,0,1,0,0,"half_rep, body_sway"
+subject_011,subject_011_bad_diag,diagonal,L,8,25.2,26.4,1.2,93.0,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_011,subject_011_bad_diag,diagonal,R,9,25.87,27.93,2.06,78.4,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_011,subject_011_bad_diag,diagonal,L,10,28.27,29.6,1.33,96.6,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_012,subject_012_bad_diag,diagonal,R,0,2.13,2.87,0.74,59.1,bad,0,1,0,0,0,1,1,0,"too_fast, body_sway, shrug"
+subject_012,subject_012_bad_diag,diagonal,L,1,5.33,6.53,1.2,79.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,2,5.4,6.53,1.13,90.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_diag,diagonal,R,3,7.2,8.6,1.4,97.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_diag,diagonal,L,4,9.4,10.6,1.2,71.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,5,9.4,10.6,1.2,82.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,6,11.2,12.53,1.33,100.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_diag,diagonal,L,7,13.33,14.27,0.94,83.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,8,15.13,16.2,1.07,55.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,L,9,17.13,18.0,0.87,75.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,10,17.13,18.0,0.87,95.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_012,subject_012_bad_diag,diagonal,R,11,18.53,20.07,1.54,66.7,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_012,subject_012_bad_diag,diagonal,L,12,21.0,22.0,1.0,76.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,13,21.0,22.07,1.07,89.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,14,22.93,24.13,1.2,73.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,L,15,25.13,26.4,1.27,77.8,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_012,subject_012_bad_diag,diagonal,R,16,25.2,26.4,1.2,86.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,17,27.13,27.93,0.8,94.3,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_012,subject_012_bad_diag,diagonal,L,18,29.4,30.4,1.0,78.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_bad_diag,diagonal,R,19,31.13,32.33,1.2,79.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,L,0,1.4,2.53,1.13,78.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,R,1,1.4,2.4,1.0,86.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,L,2,7.07,8.0,0.93,54.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,R,3,7.13,7.87,0.74,88.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_013,subject_013_bad_diag,diagonal,R,4,9.07,9.93,0.86,92.9,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_013,subject_013_bad_diag,diagonal,L,5,11.13,12.27,1.14,58.4,bad,0,0,0,0,0,1,0,0,body_sway
+subject_013,subject_013_bad_diag,diagonal,R,6,11.2,12.27,1.07,73.5,bad,0,0,0,0,0,1,0,0,body_sway
+subject_013,subject_013_bad_diag,diagonal,R,7,13.27,14.13,0.86,93.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_013,subject_013_bad_diag,diagonal,R,8,15.4,16.53,1.13,86.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,L,9,15.47,16.53,1.06,75.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,R,10,17.27,18.67,1.4,88.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,L,11,19.47,20.67,1.2,81.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,R,12,21.47,22.53,1.06,97.6,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_013,subject_013_bad_diag,diagonal,L,13,23.47,24.67,1.2,70.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,R,14,23.53,24.67,1.14,104.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_013,subject_013_bad_diag,diagonal,R,15,25.47,26.67,1.2,95.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_013,subject_013_bad_diag,diagonal,L,16,27.53,28.67,1.14,77.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_bad_diag,diagonal,R,17,27.53,28.73,1.2,100.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,L,0,1.8,2.8,1.0,93.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,R,1,1.87,2.73,0.86,91.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,R,2,3.4,4.2,0.8,97.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_diag,diagonal,L,3,4.73,5.53,0.8,89.7,bad,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_014,subject_014_bad_diag,diagonal,R,4,4.73,5.6,0.87,89.1,bad,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_bad_diag,diagonal,R,5,6.33,7.0,0.67,102.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_diag,diagonal,L,6,7.67,8.53,0.86,94.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,R,7,7.67,8.4,0.73,85.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,L,8,10.47,11.47,1.0,91.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,R,9,10.47,11.33,0.86,90.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,L,10,13.47,14.27,0.8,93.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_014,subject_014_bad_diag,diagonal,R,11,13.47,14.27,0.8,88.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,L,12,16.2,17.13,0.93,88.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_bad_diag,diagonal,R,13,16.2,17.0,0.8,86.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,R,14,19.07,19.87,0.8,85.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,L,15,19.13,20.0,0.87,93.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,L,16,22.0,22.8,0.8,87.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,R,17,22.0,22.73,0.73,78.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,L,18,24.87,25.73,0.86,90.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,R,19,24.87,25.67,0.8,83.8,bad,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_bad_diag,diagonal,L,20,27.73,28.67,0.94,92.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_bad_diag,diagonal,R,21,27.73,28.6,0.87,81.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,L,0,0.2,2.0,1.8,58.9,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_015,subject_015_bad_diag,diagonal,R,1,1.4,2.07,0.67,72.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_bad_diag,diagonal,R,2,2.2,4.27,2.07,62.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_015,subject_015_bad_diag,diagonal,L,3,4.93,6.6,1.67,47.4,bad,0,0,0,0,0,0,1,0,shrug
+subject_015,subject_015_bad_diag,diagonal,R,4,6.07,6.67,0.6,89.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_bad_diag,diagonal,R,5,7.13,8.87,1.74,55.7,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_015,subject_015_bad_diag,diagonal,L,6,9.27,10.73,1.46,55.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,7,10.13,11.07,0.94,63.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,8,11.47,12.47,1.0,60.4,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_015,subject_015_bad_diag,diagonal,L,9,13.27,14.67,1.4,74.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,10,15.27,16.8,1.53,73.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,11,17.53,18.2,0.67,85.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_bad_diag,diagonal,L,12,17.6,19.33,1.73,42.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,13,18.73,19.6,0.87,75.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,14,20.13,21.53,1.4,69.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,L,15,22.27,23.73,1.46,61.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,16,23.2,23.87,0.67,78.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_bad_diag,diagonal,R,17,24.47,25.07,0.6,81.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_bad_diag,diagonal,L,18,26.53,27.93,1.4,45.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_bad_diag,diagonal,R,19,28.67,29.93,1.26,74.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,R,0,0.13,0.93,0.8,77.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,1,1.47,2.4,0.93,93.0,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_016,subject_016_bad_diag,diagonal,R,2,3.0,3.8,0.8,88.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,3,4.53,5.4,0.87,89.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,R,4,5.93,6.8,0.87,82.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,L,5,7.47,8.33,0.86,82.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,R,6,9.13,9.87,0.74,74.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,7,10.53,11.53,1.0,68.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,R,8,12.2,12.93,0.73,71.3,bad,0,1,0,0,0,0,0,1,"too_fast, leg_drive"
+subject_016,subject_016_bad_diag,diagonal,L,9,13.6,14.53,0.93,87.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,R,10,15.2,15.93,0.73,82.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,11,16.6,17.53,0.93,98.0,bad,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_016,subject_016_bad_diag,diagonal,R,12,18.27,19.07,0.8,78.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,13,19.67,20.73,1.06,99.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_016,subject_016_bad_diag,diagonal,R,14,21.4,22.2,0.8,73.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,15,22.87,23.8,0.93,93.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_016,subject_016_bad_diag,diagonal,R,16,24.47,25.2,0.73,78.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_bad_diag,diagonal,L,17,26.0,26.93,0.93,84.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_bad_diag,diagonal,R,18,27.67,28.4,0.73,84.5,bad,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_017,subject_017_bad_diag,diagonal,R,0,0.0,0.73,0.73,100.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_bad_diag,diagonal,L,1,1.2,2.07,0.87,91.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,R,2,2.67,3.6,0.93,97.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,L,3,4.2,4.87,0.67,86.7,bad,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_bad_diag,diagonal,R,4,5.4,6.33,0.93,90.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,L,5,7.0,7.73,0.73,96.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_bad_diag,diagonal,R,6,8.4,9.2,0.8,83.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_bad_diag,diagonal,L,7,9.67,10.6,0.93,93.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,R,8,11.2,11.93,0.73,83.4,bad,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_bad_diag,diagonal,L,9,12.67,13.6,0.93,91.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,R,10,14.27,15.13,0.86,96.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,L,11,15.73,16.6,0.87,99.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,R,12,17.2,18.2,1.0,100.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,L,13,18.8,19.73,0.93,88.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_bad_diag,diagonal,L,14,22.07,22.93,0.86,92.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,R,15,23.6,24.67,1.07,96.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_bad_diag,diagonal,L,16,25.27,26.13,0.86,92.3,bad,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_017,subject_017_bad_diag,diagonal,R,17,26.93,27.87,0.94,86.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,L,0,0.27,1.33,1.06,12.4,bad,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_018,subject_018_bad_diag,diagonal,R,1,1.93,3.0,1.07,40.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,R,2,3.07,3.73,0.66,31.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_018,subject_018_bad_diag,diagonal,L,3,3.73,4.6,0.87,84.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,R,4,3.93,4.73,0.8,85.6,bad,0,1,0,0,1,0,1,0,"too_fast, arm_swing, shrug"
+subject_018,subject_018_bad_diag,diagonal,R,5,5.27,6.53,1.26,38.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,R,6,6.67,8.2,1.53,44.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_018,subject_018_bad_diag,diagonal,L,7,7.13,8.13,1.0,79.5,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_018,subject_018_bad_diag,diagonal,R,8,8.73,10.0,1.27,10.9,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_018,subject_018_bad_diag,diagonal,R,9,10.07,11.67,1.6,80.7,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_018,subject_018_bad_diag,diagonal,L,10,10.73,11.6,0.87,82.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,R,11,12.2,13.47,1.27,18.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,R,12,13.8,14.6,0.8,71.6,bad,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_018,subject_018_bad_diag,diagonal,L,13,14.0,14.93,0.93,64.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_018,subject_018_bad_diag,diagonal,R,14,15.47,16.73,1.26,33.4,bad,0,0,0,1,0,0,0,0,dropped_fast
+subject_018,subject_018_bad_diag,diagonal,L,15,17.47,18.47,1.0,73.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_bad_diag,diagonal,R,16,19.13,20.13,1.0,66.4,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_018,subject_018_bad_diag,diagonal,L,17,21.07,21.93,0.86,66.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,R,0,1.47,2.73,1.26,97.0,bad,1,0,0,0,0,0,0,0,half_rep
+subject_019,subject_019_bad_diag,diagonal,L,1,3.13,3.87,0.74,103.1,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_diag,diagonal,R,2,4.2,5.53,1.33,82.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,R,3,7.13,8.33,1.2,85.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,L,4,9.0,9.73,0.73,87.1,bad,0,1,0,0,0,0,0,0,too_fast
+subject_019,subject_019_bad_diag,diagonal,R,5,10.13,11.33,1.2,85.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,L,6,12.0,12.8,0.8,88.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_019,subject_019_bad_diag,diagonal,R,7,13.2,14.53,1.33,82.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,L,8,14.73,15.47,0.74,96.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_diag,diagonal,R,9,15.8,17.07,1.27,81.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,L,10,17.47,18.2,0.73,96.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_diag,diagonal,R,11,18.4,19.73,1.33,76.9,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,L,12,20.07,20.87,0.8,91.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_019,subject_019_bad_diag,diagonal,R,13,21.2,22.6,1.4,78.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_bad_diag,diagonal,L,14,22.93,23.73,0.8,95.0,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,L,0,2.47,3.07,0.6,106.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,R,1,3.73,4.73,1.0,106.1,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_diag,diagonal,L,2,5.2,5.93,0.73,100.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,L,3,8.13,8.87,0.74,96.7,bad,1,1,0,1,0,0,0,0,"half_rep, too_fast, dropped_fast"
+subject_020,subject_020_bad_diag,diagonal,L,4,11.13,11.87,0.74,104.3,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,L,5,13.93,14.6,0.67,102.8,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,R,6,15.13,16.07,0.94,108.6,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_diag,diagonal,L,7,16.53,17.27,0.74,92.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,R,8,17.87,18.8,0.93,106.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_diag,diagonal,L,9,19.33,20.0,0.67,104.0,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,R,10,20.4,21.47,1.07,91.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_diag,diagonal,L,11,21.87,22.6,0.73,97.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,R,12,23.27,24.13,0.86,100.6,bad,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_bad_diag,diagonal,L,13,24.73,25.53,0.8,93.5,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_020,subject_020_bad_diag,diagonal,L,14,27.67,28.4,0.73,92.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_021,subject_021_bad_diag,diagonal,R,0,0.0,7.27,7.27,31.0,bad,0,0,1,0,1,0,1,0,"too_slow, arm_swing, shrug"
+subject_021,subject_021_bad_diag,diagonal,L,1,1.2,2.07,0.87,76.4,bad,0,0,0,0,0,0,1,0,shrug
+subject_021,subject_021_bad_diag,diagonal,L,2,3.13,4.13,1.0,57.1,bad,0,0,0,0,0,0,1,0,shrug
+subject_021,subject_021_bad_diag,diagonal,L,3,5.2,6.13,0.93,77.8,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_021,subject_021_bad_diag,diagonal,L,4,7.4,8.2,0.8,71.5,bad,0,1,0,0,0,0,0,0,too_fast
+subject_021,subject_021_bad_diag,diagonal,R,5,7.4,12.07,4.67,29.7,bad,0,0,1,0,0,1,0,1,"too_slow, body_sway, leg_drive"
+subject_021,subject_021_bad_diag,diagonal,L,6,9.2,10.13,0.93,61.7,bad,0,0,0,0,0,0,1,0,shrug
+subject_021,subject_021_bad_diag,diagonal,L,7,11.2,11.93,0.73,89.1,bad,0,1,0,0,1,1,1,0,"too_fast, arm_swing, body_sway, shrug"
+subject_021,subject_021_bad_diag,diagonal,R,8,12.2,13.6,1.4,92.2,bad,1,0,0,0,1,0,1,0,"half_rep, arm_swing, shrug"
+subject_021,subject_021_bad_diag,diagonal,L,9,13.2,14.2,1.0,58.3,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_diag,diagonal,R,10,13.8,15.33,1.53,88.6,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_021,subject_021_bad_diag,diagonal,L,11,15.33,16.2,0.87,65.4,bad,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_021,subject_021_bad_diag,diagonal,R,12,15.4,19.8,4.4,37.3,bad,0,0,1,1,1,0,0,0,"too_slow, dropped_fast, arm_swing"
+subject_021,subject_021_bad_diag,diagonal,L,13,17.27,18.13,0.86,57.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_diag,diagonal,L,14,19.2,20.13,0.93,71.8,bad,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_021,subject_021_bad_diag,diagonal,R,15,19.8,21.8,2.0,89.0,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_021,subject_021_bad_diag,diagonal,L,16,21.27,22.2,0.93,54.5,bad,0,0,0,0,1,0,0,0,arm_swing
+subject_021,subject_021_bad_diag,diagonal,R,17,22.07,23.4,1.33,90.3,bad,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_021,subject_021_bad_diag,diagonal,L,18,23.27,24.2,0.93,67.7,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_diag,diagonal,L,19,25.13,26.0,0.87,57.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_bad_diag,diagonal,L,20,26.87,27.87,1.0,54.3,bad,0,0,0,0,0,1,0,0,body_sway
+subject_022,subject_022_bad_diag,diagonal,R,0,0.07,2.33,2.26,43.6,bad,0,0,0,0,0,0,1,0,shrug
+subject_022,subject_022_bad_diag,diagonal,L,1,0.8,1.47,0.67,77.7,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_diag,diagonal,L,2,2.13,2.93,0.8,81.8,bad,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_022,subject_022_bad_diag,diagonal,R,3,2.33,4.13,1.8,38.4,bad,0,0,0,1,0,0,1,0,"dropped_fast, shrug"
+subject_022,subject_022_bad_diag,diagonal,L,4,3.67,4.47,0.8,64.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_diag,diagonal,L,5,5.07,5.87,0.8,67.3,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_diag,diagonal,L,6,6.73,7.53,0.8,100.6,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_diag,diagonal,L,7,8.13,8.93,0.8,90.7,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_022,subject_022_bad_diag,diagonal,L,8,9.6,10.47,0.87,83.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_diag,diagonal,L,9,11.13,12.0,0.87,77.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_diag,diagonal,L,10,12.6,13.47,0.87,79.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_diag,diagonal,L,11,14.07,14.93,0.86,86.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_diag,diagonal,L,12,15.53,16.4,0.87,80.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_diag,diagonal,L,13,17.0,17.87,0.87,91.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_022,subject_022_bad_diag,diagonal,L,14,18.47,19.27,0.8,86.9,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_diag,diagonal,L,15,19.93,20.73,0.8,80.2,bad,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_bad_diag,diagonal,L,16,21.33,22.2,0.87,59.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_bad_diag,diagonal,L,17,22.8,23.67,0.87,71.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_diag,diagonal,L,0,0.0,1.13,1.13,104.3,bad,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_023,subject_023_bad_diag,diagonal,R,1,0.0,1.13,1.13,92.5,bad,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_023,subject_023_bad_diag,diagonal,L,2,2.53,3.67,1.14,87.2,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_bad_diag,diagonal,R,3,5.27,6.2,0.93,109.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,R,4,10.27,11.33,1.06,103.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,L,5,10.4,11.33,0.93,107.3,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,L,6,12.8,13.67,0.87,108.2,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,R,7,15.07,16.07,1.0,100.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,R,8,20.47,21.53,1.06,95.8,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,R,9,25.8,26.93,1.13,101.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,L,10,30.93,31.8,0.87,109.7,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,R,11,30.93,31.8,0.87,107.4,bad,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_bad_diag,diagonal,L,12,33.33,34.13,0.8,113.9,bad,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_024,subject_024_bad_diag,diagonal,L,0,0.0,2.87,2.87,53.4,bad,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_024,subject_024_bad_diag,diagonal,R,1,0.0,4.33,4.33,16.7,bad,0,0,1,0,1,1,1,0,"too_slow, arm_swing, body_sway, shrug"
+subject_024,subject_024_bad_diag,diagonal,L,2,2.87,4.2,1.33,37.2,bad,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_024,subject_024_bad_diag,diagonal,L,3,4.73,6.27,1.54,99.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_diag,diagonal,R,4,6.67,8.0,1.33,75.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,L,5,8.47,10.07,1.6,86.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,R,6,10.53,11.87,1.34,76.6,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,L,7,12.4,14.0,1.6,81.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,R,8,14.47,15.87,1.4,76.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,L,9,16.33,17.87,1.54,90.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,R,10,18.53,19.87,1.34,71.1,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,L,11,20.33,21.8,1.47,92.9,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_diag,diagonal,R,12,22.27,23.53,1.26,73.8,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,L,13,24.13,25.53,1.4,92.5,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_diag,diagonal,R,14,26.07,27.27,1.2,74.4,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_bad_diag,diagonal,L,15,27.73,29.2,1.47,106.1,bad,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_bad_diag,diagonal,R,16,29.6,30.87,1.27,72.5,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_bad_diag,diagonal,L,0,2.13,2.73,0.6,101.6,bad,1,1,0,0,0,1,0,0,"half_rep, too_fast, body_sway"
+subject_026,subject_026_bad_diag,diagonal,R,1,3.93,4.87,0.94,73.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_bad_diag,diagonal,L,2,5.8,6.93,1.13,72.7,bad,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_026,subject_026_bad_diag,diagonal,L,3,9.93,10.87,0.94,40.3,bad,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_026,subject_026_bad_diag,diagonal,L,4,13.8,14.73,0.93,76.1,bad,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_026,subject_026_bad_diag,diagonal,R,5,17.4,18.13,0.73,84.3,bad,0,1,0,1,0,1,0,1,"too_fast, dropped_fast, body_sway, leg_drive"
+subject_026,subject_026_bad_diag,diagonal,L,6,17.47,18.4,0.93,79.3,bad,0,0,0,0,0,1,1,1,"body_sway, shrug, leg_drive"
+subject_026,subject_026_bad_diag,diagonal,R,7,19.67,20.6,0.93,83.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_bad_diag,diagonal,L,8,21.53,22.6,1.07,88.6,bad,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_026,subject_026_bad_diag,diagonal,R,9,24.13,24.67,0.54,85.6,bad,0,1,0,0,0,0,0,0,too_fast
+subject_026,subject_026_bad_diag,diagonal,L,10,25.53,26.73,1.2,64.9,bad,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_026,subject_026_bad_diag,diagonal,R,11,27.6,28.53,0.93,73.0,bad,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,R,0,0.0,0.67,0.67,114.7,good,1,1,0,0,1,1,1,1,"half_rep, too_fast, arm_swing, body_sway, shrug, leg_drive"
+subject_001,subject_001_good_diag,diagonal,R,1,6.8,8.67,1.87,80.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,L,2,9.27,10.33,1.06,70.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,R,3,9.27,10.4,1.13,86.4,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_001,subject_001_good_diag,diagonal,R,4,10.87,12.53,1.66,95.6,good,1,0,0,0,0,0,0,0,half_rep
+subject_001,subject_001_good_diag,diagonal,L,5,13.0,14.13,1.13,77.5,good,0,0,0,0,0,1,0,0,body_sway
+subject_001,subject_001_good_diag,diagonal,R,6,13.13,14.27,1.14,82.2,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_001,subject_001_good_diag,diagonal,R,7,14.87,15.6,0.73,99.8,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_001,subject_001_good_diag,diagonal,R,8,15.6,16.53,0.93,93.0,good,1,0,0,0,0,0,0,0,half_rep
+subject_001,subject_001_good_diag,diagonal,L,9,17.13,18.2,1.07,76.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,R,10,18.87,20.53,1.66,64.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,L,11,21.2,22.27,1.07,74.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,R,12,23.0,24.67,1.67,74.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,L,13,25.27,26.33,1.06,83.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,L,14,29.27,30.27,1.0,63.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,R,15,31.0,32.47,1.47,62.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,L,16,33.13,34.2,1.07,82.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,R,17,34.8,36.4,1.6,77.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_001,subject_001_good_diag,diagonal,L,18,37.0,37.93,0.93,89.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_001,subject_001_good_diag,diagonal,R,19,37.0,38.0,1.0,89.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_diag,diagonal,R,0,0.27,3.33,3.06,73.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_diag,diagonal,L,1,4.87,7.47,2.6,28.1,good,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_002,subject_002_good_diag,diagonal,R,2,4.87,5.73,0.86,82.7,good,0,0,0,0,0,0,0,1,leg_drive
+subject_002,subject_002_good_diag,diagonal,R,3,5.8,7.53,1.73,68.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_diag,diagonal,R,4,8.93,11.47,2.54,73.4,good,0,0,0,0,1,0,0,1,"arm_swing, leg_drive"
+subject_002,subject_002_good_diag,diagonal,R,5,12.87,14.27,1.4,78.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_diag,diagonal,L,6,13.07,15.33,2.26,34.5,good,0,0,0,0,0,0,1,0,shrug
+subject_002,subject_002_good_diag,diagonal,R,7,14.33,15.8,1.47,81.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_diag,diagonal,R,8,16.93,19.8,2.87,73.5,good,0,0,0,0,1,0,0,0,arm_swing
+subject_002,subject_002_good_diag,diagonal,R,9,21.0,22.73,1.73,94.7,good,1,0,0,0,0,1,0,1,"half_rep, body_sway, leg_drive"
+subject_002,subject_002_good_diag,diagonal,L,10,21.4,23.8,2.4,37.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_002,subject_002_good_diag,diagonal,R,11,22.8,23.8,1.0,94.0,good,1,0,0,0,0,0,0,0,half_rep
+subject_002,subject_002_good_diag,diagonal,R,12,25.2,28.0,2.8,70.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_003,subject_003_good_diag,diagonal,R,0,0.27,1.8,1.53,28.8,good,0,0,0,0,1,0,0,0,arm_swing
+subject_003,subject_003_good_diag,diagonal,R,1,2.33,3.93,1.6,87.8,good,0,0,0,0,0,0,1,0,shrug
+subject_003,subject_003_good_diag,diagonal,L,2,2.47,3.93,1.46,54.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_good_diag,diagonal,R,3,4.4,6.33,1.93,62.8,good,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_003,subject_003_good_diag,diagonal,R,4,6.8,8.93,2.13,102.8,good,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_003,subject_003_good_diag,diagonal,L,5,6.87,8.73,1.86,58.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_good_diag,diagonal,R,6,9.33,11.2,1.87,62.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_good_diag,diagonal,R,7,11.73,13.73,2.0,56.2,good,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_003,subject_003_good_diag,diagonal,L,8,11.87,13.67,1.8,57.5,good,0,0,0,0,0,1,0,0,body_sway
+subject_003,subject_003_good_diag,diagonal,R,9,14.2,16.2,2.0,61.8,good,0,0,0,0,1,0,0,0,arm_swing
+subject_003,subject_003_good_diag,diagonal,L,10,16.8,17.73,0.93,76.1,good,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_003,subject_003_good_diag,diagonal,R,11,16.8,17.67,0.87,32.2,good,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_003,subject_003_good_diag,diagonal,R,12,17.73,18.6,0.87,76.9,good,0,0,0,0,0,0,1,1,"shrug, leg_drive"
+subject_003,subject_003_good_diag,diagonal,L,13,17.93,18.6,0.67,72.0,good,0,1,0,0,0,0,1,0,"too_fast, shrug"
+subject_003,subject_003_good_diag,diagonal,R,14,19.13,21.4,2.27,36.5,good,0,0,0,1,1,0,1,0,"dropped_fast, arm_swing, shrug"
+subject_003,subject_003_good_diag,diagonal,R,15,21.87,22.87,1.0,92.1,good,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_003,subject_003_good_diag,diagonal,L,16,22.07,22.87,0.8,57.4,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_003,subject_003_good_diag,diagonal,L,17,22.87,23.67,0.8,59.3,good,0,1,0,0,0,0,0,0,too_fast
+subject_003,subject_003_good_diag,diagonal,R,18,24.27,26.53,2.26,12.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_003,subject_003_good_diag,diagonal,R,19,27.0,27.8,0.8,65.1,good,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_003,subject_003_good_diag,diagonal,L,20,27.13,28.73,1.6,48.3,good,0,0,0,1,0,0,1,1,"dropped_fast, shrug, leg_drive"
+subject_003,subject_003_good_diag,diagonal,R,21,28.07,28.73,0.66,94.3,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_003,subject_003_good_diag,diagonal,R,22,29.33,31.73,2.4,31.1,good,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_004,subject_004_good_diag,diagonal,R,0,1.2,3.67,2.47,70.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_good_diag,diagonal,R,1,4.8,7.6,2.8,3.0,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_004,subject_004_good_diag,diagonal,L,2,5.07,7.27,2.2,60.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_good_diag,diagonal,R,3,8.73,11.2,2.47,59.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_good_diag,diagonal,R,4,12.27,14.73,2.46,27.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_004,subject_004_good_diag,diagonal,L,5,12.47,14.6,2.13,57.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_good_diag,diagonal,R,6,16.0,18.47,2.47,74.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_good_diag,diagonal,R,7,19.6,20.4,0.8,32.9,good,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_004,subject_004_good_diag,diagonal,L,8,19.73,21.87,2.14,75.6,good,0,0,0,1,1,1,0,0,"dropped_fast, arm_swing, body_sway"
+subject_004,subject_004_good_diag,diagonal,R,9,20.67,22.13,1.46,74.0,good,0,0,0,0,0,1,0,0,body_sway
+subject_004,subject_004_good_diag,diagonal,R,10,23.2,25.47,2.27,65.6,good,0,0,0,0,0,0,0,1,leg_drive
+subject_004,subject_004_good_diag,diagonal,R,11,26.47,27.13,0.66,80.9,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_004,subject_004_good_diag,diagonal,L,12,26.6,28.67,2.07,62.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_004,subject_004_good_diag,diagonal,R,13,27.13,29.0,1.87,79.3,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_005,subject_005_good_diag,diagonal,R,0,0.0,0.93,0.93,93.3,good,1,0,0,0,0,0,0,0,half_rep
+subject_005,subject_005_good_diag,diagonal,L,1,2.2,3.47,1.27,76.9,good,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_good_diag,diagonal,R,2,2.2,3.33,1.13,29.2,good,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_good_diag,diagonal,R,3,4.67,6.07,1.4,88.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,L,4,7.47,8.73,1.26,76.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,5,7.47,8.73,1.26,57.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,6,10.0,11.47,1.47,85.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,L,7,12.67,13.93,1.26,76.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,8,12.8,13.8,1.0,39.1,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_005,subject_005_good_diag,diagonal,R,9,15.07,16.53,1.46,86.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,L,10,17.8,19.0,1.2,79.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,11,17.87,18.93,1.06,70.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,12,20.2,21.67,1.47,71.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,L,13,23.07,24.27,1.2,69.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,14,23.2,24.07,0.87,58.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,R,15,25.53,26.73,1.2,66.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_005,subject_005_good_diag,diagonal,L,16,28.13,29.33,1.2,90.6,good,1,0,0,0,0,0,1,0,"half_rep, shrug"
+subject_005,subject_005_good_diag,diagonal,R,17,28.2,29.13,0.93,41.0,good,0,0,0,0,0,0,1,0,shrug
+subject_005,subject_005_good_diag,diagonal,R,18,30.47,31.8,1.33,86.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,0,0.0,0.93,0.93,74.6,good,0,0,0,0,1,0,0,0,arm_swing
+subject_006,subject_006_good_diag,diagonal,L,1,1.4,2.4,1.0,68.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,2,2.87,4.07,1.2,75.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,3,4.67,5.6,0.93,39.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,4,6.13,7.4,1.27,77.9,good,0,0,0,0,1,0,0,0,arm_swing
+subject_006,subject_006_good_diag,diagonal,L,5,7.87,8.87,1.0,72.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,6,9.33,10.6,1.27,74.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,7,11.13,12.0,0.87,72.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_good_diag,diagonal,R,8,12.53,13.8,1.27,74.4,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_good_diag,diagonal,L,9,14.33,15.27,0.94,73.5,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_006,subject_006_good_diag,diagonal,R,10,15.8,17.07,1.27,82.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,11,17.6,18.53,0.93,44.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,12,19.07,20.4,1.33,77.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,13,20.93,21.87,0.94,75.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,14,22.33,23.8,1.47,71.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,15,24.27,25.27,1.0,71.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,16,25.67,27.0,1.33,75.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,17,27.6,28.6,1.0,58.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,R,18,29.07,30.4,1.33,68.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_006,subject_006_good_diag,diagonal,L,19,31.0,32.0,1.0,71.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,L,0,0.0,1.6,1.6,51.8,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_007,subject_007_good_diag,diagonal,R,1,0.0,1.87,1.87,41.6,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_007,subject_007_good_diag,diagonal,L,2,2.87,4.87,2.0,37.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,R,3,2.87,5.0,2.13,63.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_007,subject_007_good_diag,diagonal,R,4,6.07,8.0,1.93,12.8,good,0,0,0,0,1,0,0,0,arm_swing
+subject_007,subject_007_good_diag,diagonal,L,5,6.13,8.0,1.87,26.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,R,6,9.07,9.8,0.73,52.5,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_007,subject_007_good_diag,diagonal,R,7,9.8,11.2,1.4,58.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,L,8,12.2,13.87,1.67,22.7,good,0,0,0,0,0,1,0,0,body_sway
+subject_007,subject_007_good_diag,diagonal,R,9,12.27,13.73,1.46,42.2,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_007,subject_007_good_diag,diagonal,R,10,14.93,15.6,0.67,83.5,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_007,subject_007_good_diag,diagonal,R,11,16.07,16.87,0.8,70.1,good,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_good_diag,diagonal,L,12,18.0,19.67,1.67,37.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,R,13,18.27,19.47,1.2,70.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,R,14,20.87,21.6,0.73,68.0,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_007,subject_007_good_diag,diagonal,R,15,21.8,22.8,1.0,91.8,good,1,0,0,0,0,0,0,0,half_rep
+subject_007,subject_007_good_diag,diagonal,L,16,23.93,25.6,1.67,53.0,good,0,0,0,0,0,0,1,0,shrug
+subject_007,subject_007_good_diag,diagonal,R,17,24.13,25.2,1.07,65.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,R,18,26.6,27.33,0.73,86.8,good,0,1,0,0,0,0,0,0,too_fast
+subject_007,subject_007_good_diag,diagonal,R,19,27.53,28.53,1.0,37.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,L,20,29.67,31.2,1.53,43.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_007,subject_007_good_diag,diagonal,R,21,29.8,31.07,1.27,68.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,0,0.0,1.27,1.27,69.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,1,2.07,3.13,1.06,78.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,2,4.13,5.8,1.67,73.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,3,6.67,7.87,1.2,86.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,4,8.8,10.47,1.67,62.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,5,11.33,12.53,1.2,72.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,6,13.27,14.8,1.53,73.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,7,15.73,17.0,1.27,67.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,8,18.0,19.47,1.47,73.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,9,20.47,21.67,1.2,71.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,10,22.53,24.2,1.67,67.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,11,25.2,26.4,1.2,70.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,R,12,27.4,29.07,1.67,62.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_008,subject_008_good_diag,diagonal,L,13,30.13,31.27,1.14,74.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_009,subject_009_good_diag,diagonal,R,0,0.87,2.07,1.2,94.8,good,1,0,0,0,1,1,1,1,"half_rep, arm_swing, body_sway, shrug, leg_drive"
+subject_009,subject_009_good_diag,diagonal,L,1,0.93,2.07,1.14,31.5,good,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_009,subject_009_good_diag,diagonal,R,2,5.47,6.6,1.13,114.0,good,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,L,3,5.67,6.6,0.93,93.1,good,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,R,4,8.0,9.4,1.4,59.9,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_good_diag,diagonal,L,5,8.13,9.33,1.2,82.9,good,0,0,0,0,0,1,0,0,body_sway
+subject_009,subject_009_good_diag,diagonal,R,6,10.47,11.73,1.26,19.2,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_009,subject_009_good_diag,diagonal,L,7,10.8,11.8,1.0,63.8,good,0,0,0,0,1,1,1,1,"arm_swing, body_sway, shrug, leg_drive"
+subject_009,subject_009_good_diag,diagonal,R,8,13.4,14.47,1.07,113.5,good,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,L,9,13.53,15.8,2.27,80.3,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,R,10,14.73,18.0,3.27,114.9,good,1,0,0,1,1,1,1,1,"half_rep, dropped_fast, arm_swing, body_sway, shrug, leg_drive"
+subject_009,subject_009_good_diag,diagonal,L,11,16.0,17.87,1.87,100.6,good,1,0,0,0,1,1,0,1,"half_rep, arm_swing, body_sway, leg_drive"
+subject_009,subject_009_good_diag,diagonal,L,12,18.47,20.93,2.46,88.1,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_009,subject_009_good_diag,diagonal,R,13,19.8,21.13,1.33,107.5,good,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,L,14,24.27,30.07,5.8,85.8,good,0,0,1,1,1,1,1,0,"too_slow, dropped_fast, arm_swing, body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,R,15,24.27,29.07,4.8,100.0,good,1,0,1,0,1,1,1,0,"half_rep, too_slow, arm_swing, body_sway, shrug"
+subject_009,subject_009_good_diag,diagonal,R,16,29.2,30.2,1.0,106.5,good,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+subject_010,subject_010_good_diag,diagonal,R,0,2.33,4.13,1.8,75.4,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_010,subject_010_good_diag,diagonal,L,1,5.67,6.4,0.73,102.4,good,1,1,0,0,0,1,0,0,"half_rep, too_fast, body_sway"
+subject_010,subject_010_good_diag,diagonal,R,2,6.87,8.47,1.6,79.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_diag,diagonal,R,3,9.33,9.87,0.54,82.2,good,0,1,0,0,0,0,0,0,too_fast
+subject_010,subject_010_good_diag,diagonal,R,4,11.0,12.6,1.6,40.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_diag,diagonal,R,5,15.4,16.4,1.0,69.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_010,subject_010_good_diag,diagonal,L,6,17.33,18.8,1.47,94.4,good,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_010,subject_010_good_diag,diagonal,R,7,19.27,20.8,1.53,67.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_diag,diagonal,L,8,21.87,22.87,1.0,93.1,good,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_010,subject_010_good_diag,diagonal,R,9,23.27,24.8,1.53,63.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_diag,diagonal,R,10,27.13,28.67,1.54,55.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_010,subject_010_good_diag,diagonal,L,11,29.13,30.67,1.54,91.1,good,1,0,0,0,0,1,0,0,"half_rep, body_sway"
+subject_010,subject_010_good_diag,diagonal,R,12,31.13,32.6,1.47,42.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,0,0.07,2.53,2.46,67.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,L,1,1.87,3.13,1.26,57.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,2,2.73,5.2,2.47,51.4,good,0,0,0,0,0,1,0,0,body_sway
+subject_011,subject_011_good_diag,diagonal,L,3,5.33,6.47,1.14,67.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,4,5.4,8.8,3.4,47.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_011,subject_011_good_diag,diagonal,L,5,9.0,10.27,1.27,66.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,6,10.47,16.0,5.53,77.7,good,0,0,1,0,0,0,0,0,too_slow
+subject_011,subject_011_good_diag,diagonal,L,7,13.4,13.93,0.53,96.4,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_011,subject_011_good_diag,diagonal,R,8,16.13,19.6,3.47,22.2,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_011,subject_011_good_diag,diagonal,L,9,16.2,17.47,1.27,54.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,10,19.8,23.07,3.27,81.7,good,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_011,subject_011_good_diag,diagonal,L,11,19.87,21.13,1.26,65.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,12,23.4,26.73,3.33,78.5,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_011,subject_011_good_diag,diagonal,L,13,23.47,24.6,1.13,50.9,good,0,0,0,0,0,0,1,0,shrug
+subject_011,subject_011_good_diag,diagonal,L,14,27.0,28.33,1.33,64.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,R,15,28.73,30.33,1.6,56.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_011,subject_011_good_diag,diagonal,L,16,30.6,31.47,0.87,50.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,R,0,0.53,2.33,1.8,56.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,L,1,3.13,4.93,1.8,75.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,R,2,3.27,5.07,1.8,88.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,R,3,5.73,7.73,2.0,72.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,L,4,8.73,10.47,1.74,58.9,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_012,subject_012_good_diag,diagonal,R,5,11.27,13.47,2.2,52.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,L,6,14.27,15.93,1.66,63.6,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_012,subject_012_good_diag,diagonal,R,7,14.27,15.73,1.46,90.6,good,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+subject_012,subject_012_good_diag,diagonal,R,8,16.8,19.0,2.2,41.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,L,9,19.87,21.73,1.86,54.3,good,0,0,0,0,0,1,0,0,body_sway
+subject_012,subject_012_good_diag,diagonal,R,10,19.93,20.67,0.74,100.6,good,1,1,0,0,1,1,0,0,"half_rep, too_fast, arm_swing, body_sway"
+subject_012,subject_012_good_diag,diagonal,R,11,20.87,21.6,0.73,83.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_012,subject_012_good_diag,diagonal,R,12,22.4,24.73,2.33,40.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_012,subject_012_good_diag,diagonal,L,13,25.6,27.4,1.8,77.7,good,0,0,0,0,0,1,0,0,body_sway
+subject_012,subject_012_good_diag,diagonal,R,14,25.73,27.4,1.67,79.4,good,0,0,0,0,0,1,0,0,body_sway
+subject_012,subject_012_good_diag,diagonal,R,15,28.2,30.47,2.27,53.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_diag,diagonal,L,0,0.0,0.8,0.8,35.9,good,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+subject_013,subject_013_good_diag,diagonal,R,1,0.0,0.73,0.73,87.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_013,subject_013_good_diag,diagonal,R,2,1.6,2.87,1.27,106.5,good,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_013,subject_013_good_diag,diagonal,L,3,3.87,4.93,1.06,45.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_diag,diagonal,R,4,5.87,7.27,1.4,91.1,good,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_013,subject_013_good_diag,diagonal,L,5,8.07,9.07,1.0,67.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_diag,diagonal,R,6,10.0,11.33,1.33,88.0,good,0,0,0,0,1,0,0,0,arm_swing
+subject_013,subject_013_good_diag,diagonal,L,7,12.27,13.33,1.06,49.9,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_013,subject_013_good_diag,diagonal,R,8,14.2,15.6,1.4,23.4,good,0,0,0,0,1,0,0,0,arm_swing
+subject_013,subject_013_good_diag,diagonal,L,9,16.47,17.47,1.0,61.9,good,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_013,subject_013_good_diag,diagonal,R,10,17.07,17.67,0.6,45.1,good,0,1,0,0,1,1,0,1,"too_fast, arm_swing, body_sway, leg_drive"
+subject_013,subject_013_good_diag,diagonal,R,11,18.4,19.73,1.33,35.2,good,0,0,0,0,1,0,0,0,arm_swing
+subject_013,subject_013_good_diag,diagonal,L,12,20.67,21.8,1.13,55.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_diag,diagonal,R,13,20.8,21.67,0.87,78.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_diag,diagonal,R,14,22.73,24.0,1.27,101.2,good,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_013,subject_013_good_diag,diagonal,L,15,24.93,26.33,1.4,37.3,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_013,subject_013_good_diag,diagonal,R,16,27.0,28.27,1.27,86.8,good,0,0,0,0,1,0,0,0,arm_swing
+subject_013,subject_013_good_diag,diagonal,L,17,29.2,30.27,1.07,58.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_013,subject_013_good_diag,diagonal,R,18,29.67,30.2,0.53,70.6,good,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_good_diag,diagonal,R,0,0.0,1.2,1.2,82.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,L,1,1.67,2.73,1.06,71.6,good,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_good_diag,diagonal,R,2,1.67,2.73,1.06,76.8,good,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_good_diag,diagonal,R,3,3.33,4.73,1.4,67.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,L,4,5.27,6.33,1.06,48.7,good,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_014,subject_014_good_diag,diagonal,R,5,6.87,8.0,1.13,99.1,good,1,0,0,0,0,0,0,0,half_rep
+subject_014,subject_014_good_diag,diagonal,L,6,8.67,9.87,1.2,64.5,good,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_good_diag,diagonal,R,7,8.67,9.6,0.93,89.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,R,8,10.27,11.47,1.2,81.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,L,9,12.07,13.13,1.06,72.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,R,10,12.07,12.87,0.8,71.8,good,0,1,0,0,0,0,0,0,too_fast
+subject_014,subject_014_good_diag,diagonal,R,11,13.6,14.47,0.87,65.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,L,12,15.27,16.27,1.0,71.2,good,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_good_diag,diagonal,R,13,15.33,16.27,0.94,61.3,good,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_good_diag,diagonal,R,14,17.07,18.0,0.93,87.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,L,15,18.73,19.67,0.94,77.6,good,0,0,0,0,0,0,1,0,shrug
+subject_014,subject_014_good_diag,diagonal,R,16,18.73,19.6,0.87,76.2,good,0,0,0,0,0,0,1,0,shrug
+subject_014,subject_014_good_diag,diagonal,R,17,20.73,21.53,0.8,62.3,good,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_014,subject_014_good_diag,diagonal,L,18,22.27,23.27,1.0,69.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,R,19,22.27,23.4,1.13,28.2,good,0,0,0,0,0,1,0,0,body_sway
+subject_014,subject_014_good_diag,diagonal,R,20,23.6,24.93,1.33,54.1,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_014,subject_014_good_diag,diagonal,L,21,25.6,26.8,1.2,57.6,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_014,subject_014_good_diag,diagonal,R,22,25.6,26.67,1.07,46.5,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_014,subject_014_good_diag,diagonal,R,23,26.87,28.4,1.53,59.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_014,subject_014_good_diag,diagonal,R,24,29.13,29.67,0.54,52.1,good,0,1,0,0,1,1,0,0,"too_fast, arm_swing, body_sway"
+subject_015,subject_015_good_diag,diagonal,R,0,0.0,1.27,1.27,77.7,good,0,0,0,0,1,0,1,0,"arm_swing, shrug"
+subject_015,subject_015_good_diag,diagonal,L,1,2.0,3.8,1.8,48.2,good,0,0,0,0,0,0,1,0,shrug
+subject_015,subject_015_good_diag,diagonal,R,2,2.0,2.53,0.53,27.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_015,subject_015_good_diag,diagonal,R,3,3.0,3.73,0.73,37.1,good,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_015,subject_015_good_diag,diagonal,R,4,4.6,6.53,1.93,76.1,good,0,0,0,0,0,0,0,1,leg_drive
+subject_015,subject_015_good_diag,diagonal,L,5,7.27,9.07,1.8,61.4,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_015,subject_015_good_diag,diagonal,R,6,7.27,9.07,1.8,16.2,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_015,subject_015_good_diag,diagonal,R,7,9.8,11.87,2.07,62.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,L,8,12.87,14.53,1.66,49.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,R,9,13.87,14.73,0.86,58.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,R,10,15.4,17.53,2.13,76.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,L,11,18.27,20.0,1.73,49.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,R,12,19.2,20.07,0.87,17.2,good,0,0,0,0,0,0,1,0,shrug
+subject_015,subject_015_good_diag,diagonal,R,13,20.4,22.8,2.4,59.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_015,subject_015_good_diag,diagonal,L,14,23.53,25.27,1.74,48.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,R,15,26.0,28.0,2.0,67.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,L,16,28.6,30.33,1.73,54.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_015,subject_015_good_diag,diagonal,R,17,29.6,30.13,0.53,82.3,good,0,1,0,0,0,0,0,0,too_fast
+subject_016,subject_016_good_diag,diagonal,R,0,7.8,9.2,1.4,62.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,1,9.67,10.73,1.06,66.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,R,2,11.33,12.73,1.4,77.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,3,13.33,14.4,1.07,52.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,R,4,14.8,16.2,1.4,78.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,5,16.87,18.0,1.13,59.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,R,6,18.53,20.0,1.47,76.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,7,20.67,21.93,1.26,76.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,R,8,21.93,24.27,2.34,79.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,9,24.6,25.67,1.07,76.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,R,10,26.13,28.07,1.94,87.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,11,28.2,29.4,1.2,69.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,R,12,29.67,31.73,2.06,80.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,13,32.2,33.67,1.47,51.7,good,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_016,subject_016_good_diag,diagonal,R,14,32.73,33.73,1.0,48.3,good,0,0,0,0,0,1,0,1,"body_sway, leg_drive"
+subject_016,subject_016_good_diag,diagonal,R,15,33.93,35.47,1.54,85.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_016,subject_016_good_diag,diagonal,L,16,36.13,37.33,1.2,74.9,good,0,0,0,0,0,0,0,1,leg_drive
+subject_016,subject_016_good_diag,diagonal,R,17,37.8,39.33,1.53,84.3,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_017,subject_017_good_diag,diagonal,R,0,0.0,0.73,0.73,100.3,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_good_diag,diagonal,L,1,1.2,2.07,0.87,91.2,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,R,2,2.67,3.6,0.93,97.8,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,L,3,4.2,4.87,0.67,86.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_diag,diagonal,R,4,5.4,6.33,0.93,90.5,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,L,5,7.0,7.73,0.73,96.3,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_017,subject_017_good_diag,diagonal,R,6,8.4,9.2,0.8,83.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_diag,diagonal,L,7,9.67,10.6,0.93,93.3,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,R,8,11.2,11.93,0.73,83.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_017,subject_017_good_diag,diagonal,L,9,12.67,13.6,0.93,91.5,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,R,10,14.27,15.13,0.86,96.3,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,L,11,15.73,16.6,0.87,99.5,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,R,12,17.2,18.2,1.0,100.9,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,L,13,18.8,19.73,0.93,88.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_017,subject_017_good_diag,diagonal,L,14,22.07,22.93,0.86,92.9,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,R,15,23.6,24.67,1.07,96.3,good,1,0,0,0,0,0,0,0,half_rep
+subject_017,subject_017_good_diag,diagonal,L,16,25.27,26.13,0.86,92.3,good,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+subject_017,subject_017_good_diag,diagonal,R,17,26.93,27.87,0.94,86.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,L,0,0.27,1.4,1.13,84.6,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,R,1,0.33,1.33,1.0,68.3,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,R,2,1.93,3.07,1.14,19.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,L,3,3.67,4.67,1.0,40.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,R,4,3.67,4.53,0.86,47.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,R,5,5.2,6.47,1.27,55.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,L,6,7.2,8.13,0.93,62.5,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,R,7,7.2,8.4,1.2,26.3,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,R,8,8.53,10.0,1.47,74.5,good,0,0,0,0,0,0,1,0,shrug
+subject_018,subject_018_good_diag,diagonal,R,9,10.53,12.0,1.47,61.7,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_018,subject_018_good_diag,diagonal,L,10,10.67,12.13,1.46,46.5,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_018,subject_018_good_diag,diagonal,R,11,12.47,13.67,1.2,59.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,L,12,14.33,15.53,1.2,81.6,good,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_018,subject_018_good_diag,diagonal,R,13,14.4,15.47,1.07,74.2,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,R,14,16.2,17.47,1.27,53.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,L,15,18.2,19.4,1.2,70.4,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_018,subject_018_good_diag,diagonal,R,16,18.2,19.2,1.0,38.1,good,0,0,0,0,1,1,0,0,"arm_swing, body_sway"
+subject_018,subject_018_good_diag,diagonal,R,17,20.0,21.2,1.2,71.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_018,subject_018_good_diag,diagonal,R,18,21.93,23.13,1.2,65.9,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,L,19,22.0,23.27,1.27,47.8,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_018,subject_018_good_diag,diagonal,R,20,23.8,24.93,1.13,79.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_018,subject_018_good_diag,diagonal,R,21,25.2,26.8,1.6,77.1,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_018,subject_018_good_diag,diagonal,L,22,25.8,27.07,1.27,75.6,good,0,0,0,1,1,1,0,1,"dropped_fast, arm_swing, body_sway, leg_drive"
+subject_018,subject_018_good_diag,diagonal,R,23,27.6,28.87,1.27,70.5,good,0,0,0,0,1,0,0,0,arm_swing
+subject_019,subject_019_good_diag,diagonal,L,0,0.6,1.6,1.0,51.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,1,2.27,3.6,1.33,60.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,2,4.07,5.13,1.06,44.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,3,5.47,6.8,1.33,62.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,4,7.4,8.33,0.93,67.7,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_019,subject_019_good_diag,diagonal,R,5,8.87,10.27,1.4,45.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,6,10.8,11.67,0.87,65.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,7,12.13,13.53,1.4,76.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,8,14.0,14.93,0.93,44.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,9,15.4,16.73,1.33,57.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,10,17.4,18.27,0.87,58.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,11,18.67,20.0,1.33,67.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,12,20.73,21.8,1.07,68.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,13,22.2,23.6,1.4,69.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,14,24.33,25.33,1.0,77.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,R,15,25.93,27.4,1.47,64.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_019,subject_019_good_diag,diagonal,L,16,28.13,29.13,1.0,81.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,L,0,1.27,2.4,1.13,65.7,good,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+subject_020,subject_020_good_diag,diagonal,L,1,4.2,5.2,1.0,74.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,L,2,7.07,8.0,0.93,96.1,good,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_good_diag,diagonal,R,3,8.4,9.4,1.0,74.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,L,4,9.87,11.0,1.13,84.0,good,0,0,0,0,0,1,0,0,body_sway
+subject_020,subject_020_good_diag,diagonal,R,5,11.33,12.47,1.14,34.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_020,subject_020_good_diag,diagonal,L,6,12.8,13.73,0.93,79.1,good,0,0,0,0,0,1,0,0,body_sway
+subject_020,subject_020_good_diag,diagonal,R,7,14.2,15.27,1.07,90.9,good,1,0,0,0,0,0,0,0,half_rep
+subject_020,subject_020_good_diag,diagonal,L,8,15.6,16.73,1.13,79.6,good,0,0,0,0,0,1,0,0,body_sway
+subject_020,subject_020_good_diag,diagonal,R,9,17.33,18.13,0.8,68.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_diag,diagonal,L,10,18.67,19.6,0.93,88.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,L,11,21.6,22.53,0.93,87.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,R,12,21.93,22.93,1.0,61.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,R,13,23.07,23.93,0.86,56.2,good,0,0,0,0,1,0,0,0,arm_swing
+subject_020,subject_020_good_diag,diagonal,R,14,24.0,24.73,0.73,72.9,good,0,1,0,0,0,0,0,0,too_fast
+subject_020,subject_020_good_diag,diagonal,L,15,24.53,25.4,0.87,89.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_020,subject_020_good_diag,diagonal,L,16,27.47,28.33,0.86,70.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_diag,diagonal,R,0,0.0,0.67,0.67,83.8,good,0,1,0,0,1,0,0,0,"too_fast, arm_swing"
+subject_021,subject_021_good_diag,diagonal,R,1,4.2,6.0,1.8,90.2,good,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_021,subject_021_good_diag,diagonal,L,2,7.47,8.33,0.86,37.9,good,0,0,0,0,1,1,0,1,"arm_swing, body_sway, leg_drive"
+subject_021,subject_021_good_diag,diagonal,R,3,7.67,8.2,0.53,47.8,good,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+subject_021,subject_021_good_diag,diagonal,R,4,9.2,10.93,1.73,91.9,good,1,0,0,0,1,0,0,0,"half_rep, arm_swing"
+subject_021,subject_021_good_diag,diagonal,R,5,11.8,13.33,1.53,81.3,good,0,0,0,1,1,1,0,0,"dropped_fast, arm_swing, body_sway"
+subject_021,subject_021_good_diag,diagonal,R,6,14.13,15.8,1.67,83.7,good,0,0,0,0,1,0,0,0,arm_swing
+subject_021,subject_021_good_diag,diagonal,L,7,16.6,18.0,1.4,85.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_diag,diagonal,R,8,18.8,20.2,1.4,82.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_diag,diagonal,L,9,21.2,22.47,1.27,77.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_021,subject_021_good_diag,diagonal,R,10,21.53,22.53,1.0,79.3,good,0,0,0,0,0,1,0,0,body_sway
+subject_022,subject_022_good_diag,diagonal,R,0,0.0,0.53,0.53,87.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_good_diag,diagonal,L,1,1.27,2.33,1.06,48.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_diag,diagonal,R,2,1.53,2.27,0.74,73.2,good,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_good_diag,diagonal,R,3,3.13,4.73,1.6,84.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,L,4,5.47,6.53,1.06,57.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_diag,diagonal,R,5,5.67,6.47,0.8,74.1,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_022,subject_022_good_diag,diagonal,R,6,7.2,8.87,1.67,81.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,L,7,9.6,10.67,1.07,48.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,R,8,9.67,10.67,1.0,82.9,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_diag,diagonal,R,9,11.47,13.13,1.66,82.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,L,10,13.87,14.87,1.0,65.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_022,subject_022_good_diag,diagonal,R,11,15.67,17.4,1.73,81.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,L,12,18.07,19.13,1.06,53.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,R,13,20.0,21.47,1.47,78.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,L,14,22.27,23.27,1.0,49.1,good,0,0,0,0,0,0,0,0,none (clean)
+subject_022,subject_022_good_diag,diagonal,R,15,22.67,23.27,0.6,85.7,good,0,1,0,0,0,0,0,0,too_fast
+subject_022,subject_022_good_diag,diagonal,R,16,23.93,25.87,1.94,81.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,L,0,0.4,2.4,2.0,15.4,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_023,subject_023_good_diag,diagonal,R,1,0.4,2.27,1.87,67.7,good,0,0,0,1,0,1,1,0,"dropped_fast, body_sway, shrug"
+subject_023,subject_023_good_diag,diagonal,L,2,3.4,5.13,1.73,82.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,R,3,6.67,8.53,1.86,60.4,good,0,0,0,0,0,1,0,0,body_sway
+subject_023,subject_023_good_diag,diagonal,L,4,6.8,7.4,0.6,96.2,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,L,5,7.93,8.53,0.6,96.1,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,L,6,9.73,11.4,1.67,77.0,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_023,subject_023_good_diag,diagonal,R,7,12.8,14.6,1.8,61.5,good,0,0,0,0,0,0,1,0,shrug
+subject_023,subject_023_good_diag,diagonal,L,8,12.87,13.47,0.6,92.0,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,L,9,14.0,14.53,0.53,94.0,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,L,10,15.8,17.47,1.67,87.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,L,11,18.67,19.33,0.66,100.4,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,R,12,18.67,20.33,1.66,67.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,L,13,19.73,20.27,0.54,86.1,good,0,1,0,0,0,0,0,0,too_fast
+subject_023,subject_023_good_diag,diagonal,L,14,21.4,23.27,1.87,58.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_023,subject_023_good_diag,diagonal,L,15,24.53,25.33,0.8,93.6,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,R,16,24.67,26.67,2.0,61.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,L,17,27.8,29.6,1.8,64.8,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,R,18,30.93,33.0,2.07,57.0,good,0,0,0,0,0,1,1,0,"body_sway, shrug"
+subject_023,subject_023_good_diag,diagonal,L,19,31.07,31.67,0.6,101.5,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,L,20,32.27,32.93,0.66,98.2,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_023,subject_023_good_diag,diagonal,L,21,34.13,36.13,2.0,68.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_023,subject_023_good_diag,diagonal,L,22,37.47,38.33,0.86,104.1,good,1,0,0,0,0,0,0,0,half_rep
+subject_023,subject_023_good_diag,diagonal,R,23,37.6,39.6,2.0,55.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,L,0,0.8,1.33,0.53,71.4,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_024,subject_024_good_diag,diagonal,R,1,0.8,2.2,1.4,76.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,L,2,1.6,2.13,0.53,65.2,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,L,3,2.8,4.47,1.67,90.3,good,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_good_diag,diagonal,L,4,5.07,5.6,0.53,77.1,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,R,5,5.07,6.53,1.46,74.3,good,0,0,0,0,0,0,0,1,leg_drive
+subject_024,subject_024_good_diag,diagonal,L,6,5.93,6.47,0.54,73.6,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,L,7,7.13,8.8,1.67,90.8,good,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_good_diag,diagonal,L,8,9.47,10.0,0.53,87.1,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,R,9,9.47,10.87,1.4,79.8,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_024,subject_024_good_diag,diagonal,L,10,10.27,10.93,0.66,69.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,L,11,11.53,13.33,1.8,91.2,good,1,0,0,0,0,0,0,0,half_rep
+subject_024,subject_024_good_diag,diagonal,L,12,13.8,14.33,0.53,85.0,good,0,1,0,1,0,0,0,0,"too_fast, dropped_fast"
+subject_024,subject_024_good_diag,diagonal,R,13,13.8,15.27,1.47,66.3,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,L,14,14.67,15.27,0.6,60.3,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,L,15,15.8,17.67,1.87,71.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,R,16,18.27,19.53,1.26,76.7,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_024,subject_024_good_diag,diagonal,L,17,20.13,21.93,1.8,74.7,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,L,18,22.53,23.07,0.54,82.4,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,R,19,22.53,24.0,1.47,70.6,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_024,subject_024_good_diag,diagonal,L,20,23.4,24.0,0.6,66.5,good,0,1,0,0,0,0,0,0,too_fast
+subject_024,subject_024_good_diag,diagonal,L,21,24.6,26.4,1.8,76.9,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,R,22,27.0,28.33,1.33,74.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_024,subject_024_good_diag,diagonal,L,23,27.73,28.4,0.67,73.5,good,0,1,0,0,0,0,0,0,too_fast
+subject_026,subject_026_good_diag,diagonal,R,0,0.0,0.6,0.6,96.8,good,1,1,0,0,0,0,0,0,"half_rep, too_fast"
+subject_026,subject_026_good_diag,diagonal,L,1,1.27,2.4,1.13,27.6,good,0,0,0,0,1,1,1,0,"arm_swing, body_sway, shrug"
+subject_026,subject_026_good_diag,diagonal,R,2,3.47,5.2,1.73,84.5,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_diag,diagonal,L,3,5.87,7.2,1.33,26.4,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_diag,diagonal,R,4,7.87,9.87,2.0,90.5,good,1,0,0,0,0,0,0,0,half_rep
+subject_026,subject_026_good_diag,diagonal,L,5,10.6,11.93,1.33,36.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_diag,diagonal,R,6,12.73,14.6,1.87,93.0,good,1,0,0,0,0,0,0,0,half_rep
+subject_026,subject_026_good_diag,diagonal,L,7,15.4,16.87,1.47,37.2,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_diag,diagonal,R,8,17.73,20.6,2.87,78.0,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_diag,diagonal,L,9,20.33,21.87,1.54,68.9,good,0,0,0,1,0,0,0,0,dropped_fast
+subject_026,subject_026_good_diag,diagonal,R,10,22.67,25.33,2.66,89.6,good,0,0,0,0,0,0,0,0,none (clean)
+subject_026,subject_026_good_diag,diagonal,L,11,25.6,27.4,1.8,66.7,good,0,0,0,1,0,0,0,0,dropped_fast
+atif,atif_live_front,front,L,0,10.83,12.02,1.19,98.4,self_recorded,1,0,0,0,0,1,1,1,"half_rep, body_sway, shrug, leg_drive"
+atif,atif_live_front,front,L,1,16.8,18.58,1.78,82.9,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,R,0,16.8,18.58,1.78,86.2,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,L,2,19.18,21.31,2.13,84.9,self_recorded,0,0,0,1,0,0,0,0,dropped_fast
+atif,atif_live_front,front,R,1,19.25,21.34,2.1,82.9,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,L,3,22.14,24.24,2.1,81.8,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,R,2,22.14,24.21,2.06,82.8,self_recorded,0,0,0,1,0,0,0,0,dropped_fast
+atif,atif_live_front,front,L,4,24.97,26.86,1.89,81.6,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,R,3,24.97,26.89,1.92,87.3,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,R,4,27.63,29.59,1.96,86.5,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,L,5,27.66,29.62,1.96,79.6,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,L,6,30.21,32.41,2.2,79.9,self_recorded,0,0,0,1,0,0,0,0,dropped_fast
+atif,atif_live_front,front,R,5,30.21,32.34,2.13,85.9,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,L,7,32.97,36.33,3.35,68.7,self_recorded,0,0,0,0,1,0,0,0,arm_swing
+atif,atif_live_front,front,R,6,32.97,34.48,1.5,49.1,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,R,7,34.93,36.29,1.36,77.6,self_recorded,0,0,0,0,0,0,0,0,none (clean)
+atif,atif_live_front,front,R,8,36.47,37.44,0.98,87.1,self_recorded,0,0,0,1,0,1,0,0,"dropped_fast, body_sway"
+atif,atif_live_front,front,L,8,37.27,38.28,1.01,90.3,self_recorded,1,0,0,1,0,0,0,0,"half_rep, dropped_fast"
+atif,atif_live_front,front,R,9,38.04,40.34,2.31,93.1,self_recorded,1,0,0,0,1,1,0,1,"half_rep, arm_swing, body_sway, leg_drive"
+atif,atif_live_front,front,L,9,40.97,41.7,0.73,81.2,self_recorded,0,1,0,0,1,1,0,1,"too_fast, arm_swing, body_sway, leg_drive"
+atif,atif_live_front,front,R,10,40.97,41.7,0.73,80.2,self_recorded,0,1,0,0,0,1,0,1,"too_fast, body_sway, leg_drive"
+atif,atif_live_front,front,L,10,42.26,43.07,0.8,84.8,self_recorded,0,1,0,0,1,1,1,1,"too_fast, arm_swing, body_sway, shrug, leg_drive"
+atif,atif_live_front,front,R,11,42.26,43.03,0.77,80.9,self_recorded,0,1,0,0,0,1,1,1,"too_fast, body_sway, shrug, leg_drive"
+atif,atif_live_front,front,R,12,43.49,44.19,0.7,74.5,self_recorded,0,1,0,0,0,1,1,1,"too_fast, body_sway, shrug, leg_drive"
+atif,atif_live_front,front,L,11,43.52,44.19,0.66,81.2,self_recorded,0,1,0,0,0,1,1,1,"too_fast, body_sway, shrug, leg_drive"
+atif,atif_live_front,front,L,12,44.6,45.51,0.91,91.2,self_recorded,1,0,0,0,0,1,1,0,"half_rep, body_sway, shrug"
+atif,atif_live_front,front,R,13,44.6,45.51,0.91,94.1,self_recorded,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+atif,atif_live_front,front,L,13,46.0,46.8,0.8,83.6,self_recorded,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+atif,atif_live_front,front,R,14,46.04,46.8,0.77,78.8,self_recorded,0,1,0,0,0,1,0,0,"too_fast, body_sway"
+atif,atif_live_front,front,R,15,48.76,50.26,1.5,94.8,self_recorded,1,0,0,0,1,1,1,0,"half_rep, arm_swing, body_sway, shrug"
+atif,atif_live_front,front,L,14,48.83,50.23,1.4,95.3,self_recorded,1,0,0,1,1,1,0,0,"half_rep, dropped_fast, arm_swing, body_sway"
+atif,atif_live_front,front,R,16,50.54,51.62,1.08,89.1,self_recorded,0,0,0,1,1,1,0,0,"dropped_fast, arm_swing, body_sway"
+atif,atif_live_front,front,L,15,50.58,51.62,1.05,101.0,self_recorded,1,0,0,1,1,1,0,0,"half_rep, dropped_fast, arm_swing, body_sway"
+atif,atif_live_front,front,R,17,52.05,53.02,0.98,97.3,self_recorded,1,0,0,0,1,0,1,0,"half_rep, arm_swing, shrug"
+atif,atif_live_front,front,L,16,52.11,52.99,0.87,106.9,self_recorded,1,0,0,0,0,0,0,0,half_rep
