@@ -1,13 +1,17 @@
-# Large generated synthetic frame CSVs (regenerate with make_curl_dataset_v5.py)
+# Large generated synthetic frame CSVs
 synthetic_sets.csv
 synthetic_sets_v3.csv
 synthetic_sets_v4.csv
 synthetic_sets_v5.csv
+synthetic_squat_sets_v1.csv
+synthetic_squat_sets_v2.csv
+synthetic_curl_sets_v7.csv
 
-# Recorded webcam & test videos
+# Recorded webcam, test videos & audit images
 *.mp4
 *.avi
 *.mov
+*.jpg
 
 # Python artifacts
 __pycache__/

@@ -1,8 +1,30 @@
-# AI Bicep Curl Form Coach (`v6`)
+# AI Bicep Curl Form Coach (`v6` Hybrid → `v7` 100% Full-NN)
 
 An **offline, real-time front-camera gym coach** for **standing, both-arms-together bicep curls** (barbell curls or dual dumbbells lifted together).
 
-Just stand in front of your laptop webcam, do your curls, and it **counts every clean rep** and **tells you in plain English** what went wrong if your form slips — completely **offline** (no internet, no cloud, no GPU needed).
+- **`v7` (Latest — 100% Neural Network):** Predicts **all `15` form, posture, pose-gate, sync, and tempo checks** inside a single `197.6 KB` 1D CNN ONNX model (`0.145 ms/rep` on CPU) — **zero `if/else` form rules**.
+- **`v6` (Hybrid Baseline):** Combines `5` NN form outputs with `10` deterministic Python rules.
+
+Just stand in front of your laptop or phone camera, do your curls, and it **counts every clean rep** and **tells you in plain English** what went wrong if your form slips — completely **offline** (no internet, no cloud, no GPU needed).
+
+> Looking for the Squat coach? See the sibling repo: [whosatif/squat-form-coach](https://github.com/whosatif/squat-form-coach)
+
+---
+
+## What's New in `v7` (`100%` Full-NN — Zero `if/else` Form Rules)
+
+- **Run `v7` Live:** `python curl_coach_v7_live.py` (`curl_front_v7.onnx` + `curl_front_v7_info.json` + `curl_v7_common.py`)
+- **`17` Input Channels (`32` frames):** All `12` `v6` channels + `uarm_max` (upper-arm abduction), `stand_ratio` (hip-to-knee drop), `stance_ratio` (ankle/knee width vs shoulders), `elbow_diff` (`|elbowL - elbowR|`), and linear `dur_norm` time ramp.
+- **All `15` NN Sigmoid Outputs:** `shrug`, `elbow_flare`, `elbow_forward`, `body_sway`, `leg_drive`, `elbow_away`, `half_rep`, `too_fast`, `too_slow`, `dropped_fast`, `uneven_arms`, `alternate_arms`, `not_curl_pose`, `not_standing`, `legs_apart`. *(Lower leg weights preserved: `knee=0.3`, `hip_drop=0.3`, `leg_drive=0.4` loss weight / `0.60` threshold.)*
+- **Measured `v7` Footprint (Intel 2-core / 4-thread CPU, `7.9 GB` RAM, `CUDA: False`):**
+  - `curl_front_v7.onnx`: **`197.6 KB`** (`50,111` params), **`+6.6 MB`** ONNX RAM, **`446.4 MB`** total w/ MediaPipe Full + OpenCV, **`0.145 ms / rep`** CPU latency *(vs `v6`: `112.7 KB`, `28,405` params, `+6.3 MB` ONNX, `448.2 MB` total, `0.142 ms / rep`)*.
+- **Unseen `50` Synthetic People (`5,969` test reps, `make_curl_dataset_v7.py` + `train_curl_v7.py`):**
+  - `100%` caught (`0` FA): `elbow_away`, `too_fast`, `dropped_fast`, `uneven_arms`, `not_curl_pose`
+  - `99%` caught (`0` FA): `too_slow`, `alternate_arms`, `not_standing`, `legs_apart`
+  - `94–97%`: `shrug` (`97%`), `body_sway` (`97%`), `elbow_flare` (`95%`), `half_rep` (`94%`, `0` FA)
+  - `91%`: `leg_drive` (`2` FA) | `76%`: `elbow_forward` *(conservative Z tolerance)*
+- **Live `v7` Webcam Test (`17` reps + `1` flex, `live_coach_v7_reps.csv`):**
+  - **`16/18` actions completely right** (`7/7` clean curls = `100% GOOD`, rejected `not_curl_pose` flex `0.76`, caught `too_fast + dropped_fast` combos, `body_sway`, `uneven_arms`, `too_slow`, `not_standing`, and `legs_apart`).
 
 ---
 
@@ -193,6 +215,7 @@ Tested on the **exact same `40` unseen synthetic people (`3,032` windows)** and 
 | **`v4`** | `140` syn people (`90` ep) | `88% / 76% / 81% / 82% / 92%` | `141` | `10/17` · `4/16` · `60/63` | Same basic sitting check |
 | **`v5`** | `160` v5 syn + `30` Atif + `31` YT + `302` Mendeley (`75` ep) | `88% / 84% / 62% / 86% / 74%` | **`38`** | **`15/17` · `10/16` · `63/63`** | Anti-flex, `legs_apart`, `elbow_away`, hip-drop squat check |
 | **`v6`** | `150` v5 syn + `38` Atif + `47` YT + `302` Mendeley (`120` ep + LR decay, best val ckpt) | `86% / 89% / 67% / 87% / 82%` *(best overall catch)* | `43` *(1 leg FA)* | `14/17` · `8/16` · **`63/63`** | **Same + blocks alternate curls, sync `uneven_arms`, close-up safe knees** |
+| **`v7` (Full-NN)** | `187` v7 syn + `89×8` Atif/YT (`16ch`) + `466` Mendeley (`120` ep, `batch=128`) | `97% / 95% / 76% / 97% / 91%` + `94–100%` on all `10` new outputs | `0` on `10` new outputs (`2` leg FA) | `7/7` GOOD on live `v7`; `7/7` GOOD + `4/4` fast on unseen `v6` | **Zero `if/else` form rules — all `15` checks inside `curl_front_v7.onnx`** |
 
 ### Live `v6` Webcam Test Summary (`live_coach_v6_reps.csv`)
 In the live `v6` test session (`24` counted reps + `6` skipped poses):
@@ -218,10 +241,12 @@ In the live `v6` test session (`24` counted reps + `6` skipped poses):
 
 ## Files in This Repo
 
-- **`curl_coach_live.py`** — Main live webcam / video form coach (`v6` default)
+- **`curl_coach_v7_live.py`** & **`curl_v7_common.py`** — Main live webcam / video **100% Full-NN** curl coach & `17ch` pipeline (`v7`)
+- **`curl_front_v7.onnx` & `curl_front_v7_info.json`** — `15`-output Full-NN ONNX model (`197.6 KB`) and thresholds
+- **`make_curl_dataset_v7.py`**, **`extract_curl_v7_real.py`**, **`train_curl_v7.py`** — `v7` synthetic + deduplicated real training pipeline
+- **`curl_coach_live.py`** — Previous `v6` hybrid coach (`5` NN + `10` rules)
 - **`run_mediapipe_curl.py`** — MediaPipe PoseLandmarker 12-channel extractor & skeleton drawer
-- **`curl_front_v6.onnx` & `curl_front_v6_info.json`** — Latest trained ONNX model, thresholds, and coaching messages
-- **`curl_front_v3.onnx` – `v5.onnx` (+ `_info.json`)** — Previous model versions for comparison
+- **`curl_front_v3.onnx` – `v6.onnx` (+ `_info.json`)** — Previous model versions for comparison
 - **`pose_landmarker_full.task`** — MediaPipe PoseLandmarker Full weights (`8.96 MB`)
 - **`make_curl_dataset_v5.py`** *(plus `v3`, `v4`, `make_synthetic_sets.py`)* — Synthetic dataset generators
 - **`train_curl_v6.py`** *(plus `v3`, `v4`, `v5`, `train_curl_front.py`)* — Model training scripts
